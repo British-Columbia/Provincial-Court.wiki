@@ -5,6 +5,8 @@
 # Court Services Online 
 Electronic court registry for the Vancouver Municipal Court
 
+- Use the sidebar on the right to navigate between pages.
+
 ---
 
 - [Discord invite](https://discord.gg/FmEEFEJWeC)
