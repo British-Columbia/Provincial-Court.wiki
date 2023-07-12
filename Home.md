@@ -14,7 +14,7 @@ Use the sidebar on the right to navigate between pages.
 
 **Elections Administration**
 
-Electronic registry for elections administered by the Vancouver Municipal Court.
+The Vancouver Municipal Court is responsible for administering elections under the *Vancouver Charter*.
 
 ---
 
