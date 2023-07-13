@@ -1,4 +1,4 @@
-## Writ of Election 2023-07-13
+## Writ of Election
 
 In accordance with part 6, section 2 of the *Vancouver Charter*, the Chief Electoral Officer issues this writ of election for a **special election** to be held as follows:
 
