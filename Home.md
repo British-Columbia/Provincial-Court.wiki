@@ -12,6 +12,10 @@ The Vancouver Municipal Court is responsible for administering elections under t
 - daenerystargaryen, A.C.J.
 - Mpglasses, J.
 
+## Electoral Documentation
+
+- [Electoral Regulations](https://github.com/koala4lif/Vancouver-Municipal-Court/wiki/Electoral-Regulations)
+
 ---
 
 **REVISED JULY 12, 2023**
