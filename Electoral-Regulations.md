@@ -343,4 +343,4 @@
 
 **REVISED JULY 12, 2023**
 
-[Back to top](https://github.com/koala4lif/Vancouver-Municipal-Court/wiki/_new#contents)
+[Back to top](https://github.com/koala4lif/Vancouver-Municipal-Court/wiki/Electoral-Regulations#contents)
