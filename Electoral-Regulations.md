@@ -4,14 +4,14 @@
 
 ## Contents
 
-- [Part 1 - Interpretation and Application](https://github.com/koala4lif/Vancouver-Municipal-Court/wiki/_new#part-1---interpretation-and-application)
-- [Part 2 - Electoral Officers](https://github.com/koala4lif/Vancouver-Municipal-Court/wiki/_new#part-2---electoral-officers)
-- [Part 3 - Voters](https://github.com/koala4lif/Vancouver-Municipal-Court/wiki/_new#part-3---voters)
-- [Part 4 - Candidates](https://github.com/koala4lif/Vancouver-Municipal-Court/wiki/_new#part-4---candidates)
-- [Part 5 - Voting](https://github.com/koala4lif/Vancouver-Municipal-Court/wiki/_new#part-5---voting)
-- [Part 6 - Certification](https://github.com/koala4lif/Vancouver-Municipal-Court/wiki/_new#part-6---certification)
-- [Part 7 - Election Communications and Conduct](https://github.com/koala4lif/Vancouver-Municipal-Court/wiki/_new#part-7---election-communications-and-conduct)
-- [Part 8 - Election Offences](https://github.com/koala4lif/Vancouver-Municipal-Court/wiki/_new#part-8---election-offences)
+- [Part 1 - Interpretation and Application](https://github.com/koala4lif/Vancouver-Municipal-Court/wiki/Electoral-Regulations#part-1---interpretation-and-application)
+- [Part 2 - Electoral Officers](https://github.com/koala4lif/Vancouver-Municipal-Court/wiki/Electoral-Regulations#part-2---electoral-officers)
+- [Part 3 - Voters](https://github.com/koala4lif/Vancouver-Municipal-Court/wiki/Electoral-Regulations#part-3---voters)
+- [Part 4 - Candidates](https://github.com/koala4lif/Vancouver-Municipal-Court/wiki/Electoral-Regulations#part-4---candidates)
+- [Part 5 - Voting](https://github.com/koala4lif/Vancouver-Municipal-Court/wiki/Electoral-Regulations#part-5---voting)
+- [Part 6 - Certification](https://github.com/koala4lif/Vancouver-Municipal-Court/wiki/Electoral-Regulations#part-6---certification)
+- [Part 7 - Election Communications and Conduct](https://github.com/koala4lif/Vancouver-Municipal-Court/wiki/Electoral-Regulations#part-7---election-communications-and-conduct)
+- [Part 8 - Election Offences](https://github.com/koala4lif/Vancouver-Municipal-Court/wiki/Electoral-Regulations#part-8---election-offences)
 
 ## Part 1 - Interpretation and Application
 
@@ -297,7 +297,7 @@
 
 ### Intimidation
 
-56. An individual or organization must not intimidate an individual
+56. An individual or organization must not intimidate or threaten an individual
 - to persuade or compel an individual to vote or refrain from voting,
 - to persuade or compel an individual to vote or refrain from voting for or against a particular candidate, or
 - to punish an individual for having voted or refrained from voting.
