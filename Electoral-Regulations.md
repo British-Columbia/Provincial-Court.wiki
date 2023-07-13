@@ -60,7 +60,7 @@
 
 ### Impartiality
 
-5. All electoral officers must faithfully and impartially exercise the powers and perform the duties of office.
+5. All electoral officers must faithfully and impartially exercise the powers and perform the duties of office and be independent from every candidate.
 
 6. The chief electoral officer must not
 - hold another office or engage in other employment except as Chief Judge; or
