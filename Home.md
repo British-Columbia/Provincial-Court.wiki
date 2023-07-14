@@ -8,9 +8,14 @@ The Vancouver Municipal Court is responsible for administering elections under t
 
 ## Electoral Officers
 
-- koala4Iife, C.J.
-- daenerystargaryen, A.C.J.
-- Mpglasses, J.
+- koala4Iife, Chief Electoral Officer 
+- daenerystargaryen, District Electoral Officer
+- Mpglasses, Electoral Officer
+- Kind_Yada, Electoral Officer
+
+## General Staff
+
+- XXKenPlays, Clerk
 
 ## Electoral Documentation
 
