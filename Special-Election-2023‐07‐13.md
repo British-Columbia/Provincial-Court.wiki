@@ -1,4 +1,16 @@
-## Writ of Election
+## Candidates Listing 2023-07-15
+
+| Individual Nominated | Status | Notes |
+| --- | --- | --- |
+| Hi_Bye5544 | Declined | Invalid proof of age |
+| JumboBlueLaws11158z | Approved | |
+| myao2211 | Approved | |
+| NotDebatinglyness | Approved | |
+| cart414414 | Approved | |
+| palmurst | Declined | Indictable offence |
+| ZeusimusLukey99 | Approved | |
+
+## Writ of Election 2023-07-13
 
 In accordance with part 6, section 2 of the *Vancouver Charter*, the Chief Electoral Officer issues this writ of election for a **special election** to be held as follows:
 
