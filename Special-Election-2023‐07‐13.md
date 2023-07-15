@@ -27,7 +27,5 @@ The schedule for the special election is as follows, in Pacific Daylight Time (U
 | Voting period | 2023-07-17 9:00 pm | 2023-07-19 9:00 pm |
 | Certification of results | 2023-07-21 | |
 
-### Notes 
-
-- Nominations may be made [here](https://docs.google.com/forms/d/e/1FAIpQLSc9sEbnkm5x1zwiN3QRISfHC7QWm0kOaZiAJwGNNvlQNirIGg/viewform?usp=sf_link)
-- The [Electoral Regulations](https://github.com/koala4lif/Vancouver-Municipal-Court/wiki/Electoral-Regulations) which have recently been amended are in effect for this election.
+- ### [Nomination Form](https://docs.google.com/forms/d/e/1FAIpQLSc9sEbnkm5x1zwiN3QRISfHC7QWm0kOaZiAJwGNNvlQNirIGg/viewform?usp=sf_link)
+- ### [Electoral Regulations](https://github.com/koala4lif/Vancouver-Municipal-Court/wiki/Electoral-Regulations)
