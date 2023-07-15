@@ -332,7 +332,7 @@
 
 ### False or misleading information
 
-62. An individual must not provide false or misleading information, including material misrepresentations, to an electoral officer in order to obtain something of value or interest that the individual is not entitled to obtain.
+62. An individual must not provide false or misleading information, including material misrepresentations, to an electoral officer or in order to obtain something of value or interest that the individual is not entitled to obtain.
 
 ### Complaints regarding contraventions
 
