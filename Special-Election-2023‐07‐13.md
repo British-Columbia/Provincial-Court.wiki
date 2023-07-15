@@ -1,3 +1,13 @@
+## Candidates Listing 2023-07-15
+
+| Candidate | Status | Notes |
+| --- | --- | --- |
+| JumboBlueLaws11158z | Active | |
+| myao2211 | Active | |
+| NotDebatinglyness | Disqualified 2023-07-15 | Failed to maintain residency status |
+| cart414414 | Active | |
+| ZeusimusLukey99 | Active | |
+
 ## Nomination Results 2023-07-15
 
 | Individual Nominated | Status | Notes |
