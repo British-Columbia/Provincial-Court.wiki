@@ -48,7 +48,7 @@
 
 ### Time
 
-2. Times set under this Regulation and by an electoral officer are set to Coordinated Universal Time (UTC) unless otherwise expressly provided by this Regulation.
+2. Times set under this Regulation and by an electoral officer are set to Coordinated Universal Time (UTC) unless otherwise expressly provided by this Regulation or an electoral officer.
 
 3. If the time set under this Regulation or by an electoral officer for doing anything falls or ends on a holiday, the time is extended to the next day that is not a holiday.
 
