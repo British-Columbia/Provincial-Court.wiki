@@ -1,4 +1,4 @@
-## Candidates Listing 2023-07-15
+## Nomination Results 2023-07-15
 
 | Individual Nominated | Status | Notes |
 | --- | --- | --- |
