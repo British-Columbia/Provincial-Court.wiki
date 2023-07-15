@@ -327,8 +327,8 @@
 
 61. An individual must not
 - purport to be an electoral officer if the individual is not an election officer;
-- accepts appointment or acts as an electoral officer when not qualified;
-- impedes or obstructs an electoral officer or other individual in performing duties and exercising powers under these Regulations, the *Vancouver Charter*, or other electoral laws.
+- accept appointment or act as an electoral officer when not qualified;
+- impede or obstruct an electoral officer or other individual in performing duties and exercising powers under these Regulations, the *Vancouver Charter*, or other electoral laws.
 
 ### False or misleading information
 
