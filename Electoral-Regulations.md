@@ -120,7 +120,7 @@
 - not be disqualified from public office by the chief electoral officer, 
 - not be otherwise disqualified from public office, 
 - have not violated any laws or regulations respecting elections and
-- not to violate any laws or regulations respecting elections in the future.
+- not violate any laws or regulations respecting elections in the future.
 
 ### Making nominations
 
