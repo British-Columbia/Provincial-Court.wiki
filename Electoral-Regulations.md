@@ -117,8 +117,10 @@
 - not have more than $250.00 in unpaid fines,
 - not be subject to any warrants, 
 - not be disqualified from public office by a judge,
-- not be disqualified from public office by the chief electoral officer, and
-- not violate any laws or regulations respecting elections.
+- not be disqualified from public office by the chief electoral officer, 
+- not be otherwise disqualified from public office, 
+- have not violated any laws or regulations respecting elections and
+- not to violate any laws or regulations respecting elections in the future.
 
 ### Making nominations
 
