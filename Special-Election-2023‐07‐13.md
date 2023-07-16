@@ -1,4 +1,4 @@
-## Instructions for Voting Day 2023-07-17
+## Instructions for Voting 2023-07-17
 
 ### Polling Places
 - City courthouse on the corner of Cardero St. and Pendrell St.
