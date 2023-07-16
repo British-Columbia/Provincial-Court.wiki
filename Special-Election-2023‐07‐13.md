@@ -1,4 +1,9 @@
-## Candidates Listing 2023-07-15
+## Instructions for Polling Places
+
+- 
+
+
+## Candidates Listing
 
 | Candidate | Status | Notes |
 | --- | --- | --- |
