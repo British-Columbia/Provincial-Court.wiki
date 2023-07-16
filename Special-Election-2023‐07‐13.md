@@ -1,7 +1,14 @@
-## Instructions for Polling Places
+## Instructions for Voting Day 2023-07-17
 
-- 
+### Polling Places
+- City courthouse on the corner of Cardero St. and Pendrell St.
 
+### Conduct at Polling Places
+- There is absolutely no obstructing access to the polling places at any time.
+- There is absolutely no campaigning at or in the vicinity of polling places.
+- There is no loitering **inside** the polling places. 
+  - Voters are only allowed **inside** the building to cast their vote, and must **exit** the building as soon as their vote is cast.
+- Observers or spectators are to remain **outside** the building *except when there is 60 minutes or less to the scheduled time when the polls close, in which case individuals may observe **inside** the building*.
 
 ## Candidates Listing
 
