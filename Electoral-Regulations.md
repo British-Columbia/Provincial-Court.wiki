@@ -136,6 +136,12 @@
 - the individual earlier withdrawals, or 
 - is declared to no longer be a candidate by the chief electoral officer.
 
+19 (1) A candidate must, at all times, remain eligible as a candidate as described in this part.
+
+19 (2) If a candidate, at any time, is no longer eligible as a candidate, the chief electoral officer may declare the candidate to no longer be a candidate.
+
+19 (3) A disqualification under subsection (2) is not void even if, after the fact, the individual is or becomes eligible as a candidate.
+
 ### Withdrawal of candidate
 
 20. At any time up until 48 hours before the start of voting, a candidate may withdraw from the election by contacting the chief electoral officer.
@@ -153,7 +159,7 @@
 - the nomination was not made in accordance with this Regulation, or
 - there was material misrepresentation in the individual's nomination.
 
-24. The individual making a challenge must the candidate being challenged.
+24. The individual making a challenge must notify the candidate being challenged.
 
 25. On the hearing of a challenge, the chief electoral officer may
 - issue an order confirming the individual as a candidate, or 
@@ -192,8 +198,10 @@
 33. Other than for the purpose of voting, a candidate must not be present at a voting place during voting hours.
 
 34. The chief electoral officer may prescribe additional or replacement directives and regulations respecting individuals who may be present at a voting place for particular voting places at any time before or during voting hours.
-- (1) Including designating areas which are considered to be in the vicinity of a voting place.
-- (2) Including designating areas where individuals may spectate voting proceedings, and the rules for said spectators.
+
+34 (1) Including designating areas which are considered to be in the vicinity of a voting place.
+
+34 (2) Including designating areas where individuals may spectate voting proceedings, and the rules for said spectators.
 
 ### Alternative voting options
 
@@ -244,7 +252,8 @@
 ### Advertisements
 
 44. A landlord, person acting on a landlord's behalf, strata corporation, or person acting on behalf of a strata corporation must not prohibit a tenant or owner from displaying election advertising posters on the premises or units leased to the tenant or owner.
-- (1) This includes the use of vBoards.
+
+44 (1) This includes the use of vBoards.
 
 45. A landlord, a strata corporation or a person acting on behalf of a landlord or strata corporation may set reasonable conditions relating to the size or type of election advertising posters that may be displayed on the premises.
 
@@ -255,14 +264,20 @@
 ### Forms of campaigning prohibited
 
 47. Disruptive forms of campaigning are prohibited, including but not limited to
-- stalking while canvassing,
-- spamming messages, and
+- stalking while canvassing;
+- spamming messages;
+- campaigning in bad faith or maliciously;
+- campaigning with ill intent;
+- making misleading or false statements;
+- making misrepresentations;
+- being overtly disrespectful towards any candidate;
+- conduct which endangers the public; and
 - unlawful demonstrations.
 
 48. Unfair forms of campaigning are prohibited, including but not limited to
-- campaigning while on-duty as a public servant, peace officer, or government employee,
-- taking unfair advantage of Discord administrative mechanics offered to certain roles, 
-- taking unfair advantage of in-game mechanics offered to certain roles, and 
+- campaigning while on-duty as a public servant, peace officer, or government employee;
+- taking unfair advantage of Discord administrative mechanics offered to certain roles;
+- taking unfair advantage of in-game mechanics offered to certain roles; and 
 - taking unfair advantage of in-game administrative, developer, or console functions offered to certain individuals.
 
 ## Part 8 - Election Offences
@@ -339,7 +354,8 @@
 63. If the chief electoral officer receives a complaint alleging that this Regulation has been contravened, the chief electoral officer must consider whether to investigate the matter.
 
 64. The chief electoral officer must refuse to investigate a complaint that in the view of the chief electoral officer appears to be frivolous, vexatious or obviously unfounded.
-- (1) If a complaint is made in writing and the chief electoral officer decides not to conduct an investigation, the chief electoral officer must notify the complainant in writing of the reasons for the decision.
+
+64 (1) If a complaint is made in writing and the chief electoral officer decides not to conduct an investigation, the chief electoral officer must notify the complainant in writing of the reasons for the decision.
 
 ---
 
