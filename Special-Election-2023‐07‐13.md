@@ -2,6 +2,7 @@
 
 ### Polling Places
 - City courthouse on the corner of Cardero St. and Pendrell St.
+- Special Voting Opportunities not offered.
 
 ### Conduct at Polling Places
 - There is absolutely no obstructing access to the polling places at any time.
