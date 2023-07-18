@@ -294,6 +294,10 @@
 - application to City Council or a Court of competent jurisdiction to impose monetary penalties to the individual in violation, and
 - referral of the offence to the Attorney General for criminal prosecution.
 
+50 (1) Any appeals arising out of the decision or adjudication of an electoral officer may be directed to the chief electoral officer or, for final appeal, to City Council.
+
+50 (2) The chief electoral officer and City Council may further specify the manner and form in which an appeal described in subsection (1) must be brought, through regulation; and the appellant would be required to comply with said regulations.
+
 ### Vote buying
 
 51. An individual or organization must not pay, give, lend or procure inducement
