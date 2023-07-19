@@ -41,7 +41,7 @@ In accordance with part 6, section 2 of the *Vancouver Charter*, the Chief Elect
 | --- | --- |
 | Councillor | 1 |
 
-The schedule for the special election is as follows, in Pacific Daylight Time (UTC-7):
+The schedule for the special election is as follows, in Coordinated Universal Time (UTC):
 
 | Item | Start Time | End Time |
 | --- | --- | --- |
