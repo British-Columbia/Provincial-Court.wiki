@@ -45,9 +45,9 @@ The schedule for the special election is as follows, in Pacific Daylight Time (U
 
 | Item | Start Time | End Time |
 | --- | --- | --- |
-| Nomination period | 2023-07-13 9:00 am | 2023-07-14 9:00 pm |
-| Campaign period | 2023-07-15 9:00 am | 2023-07-17 9:00 pm |
-| Voting period | 2023-07-17 9:00 pm | 2023-07-20 1:15 am |
+| Nomination period | 2023-07-13 4:00 pm | 2023-07-15 4:00 am |
+| Campaign period | 2023-07-15 4:00 pm | 2023-07-18 4:00 am |
+| Voting period | 2023-07-18 8:15 am | 2023-07-20 8:15 am |
 | Certification of results | 2023-07-20 | |
 
 - ### [Nomination Form](https://docs.google.com/forms/d/e/1FAIpQLSc9sEbnkm5x1zwiN3QRISfHC7QWm0kOaZiAJwGNNvlQNirIGg/viewform?usp=sf_link)
