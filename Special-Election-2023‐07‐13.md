@@ -22,7 +22,7 @@ cart414414
 
 ### Challenge of Certification 
 
-A challenge of this final certification must be made on or before 2023-07-23, with the signature of at least 10 voters, and clearly stating the grounds of said challenge under the *Vancouver Charter*.
+A challenge of this final certification must be received by the Chief Electoral Officer on or before 2023-07-23, with the signature of at least 10 voters, and clearly stating the grounds of said challenge under the *Vancouver Charter*.
 
 ## Instructions for Voting 2023-07-17
 
