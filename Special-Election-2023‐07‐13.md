@@ -1,3 +1,29 @@
+## Voting Results Certified 2023-07-20
+
+The Chief Electoral Officer certifies and returns the voting results of the Special Election 2023-07-13 as follows:
+
+| Candidate | Votes |
+| --- | --- |
+| cart414414 | 38 |
+| myao2211 | 32 |
+| ZeusimusLukey99 | 3 |
+
+| Turnout: | 73 |
+| --- | --- |
+| Valid votes cast: | 73 |
+| Spoiled ballots: | 0 |
+
+### Candidate Elected
+
+**Office of Councillor (1 elected)**
+```
+cart414414
+```
+
+### Challenge of Certification 
+
+A challenge of this final certification must be made on or before 2023-07-23, with the signature of at least 10 voters, and clearly stating the grounds of said challenge under the *Vancouver Charter*.
+
 ## Instructions for Voting 2023-07-17
 
 ### Polling Places
