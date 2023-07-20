@@ -20,12 +20,13 @@ There was somewhat a lack of candidate interest, which can be partly attributed 
 ## New Electoral Regulations
 
 There was some confusion or unfamiliarity with the new Electoral Regulations:
-  - 4 of 5 candidates violated the regulations at least once.
-  - 1 of 5 candidates violated the regulations at least twice.
-  - 6 violations were recorded:
-    - 1 of 6 violations related to eligibility.
-    - 5 of 6 violations related to campaigning.
-    - 1 of 6 violations was a repeat violation.
+- 4 of 5 candidates violated the regulations at least once.
+- 1 of 5 candidates violated the regulations at least twice.
+
+6 violations were recorded:
+- 1 of 6 violations related to eligibility.
+- 5 of 6 violations related to campaigning.
+- 1 of 6 violations was a repeat violation.
 
 The new regulations were enforced with leniency:
 - 2 of 6 violations resulted in disqualification.
