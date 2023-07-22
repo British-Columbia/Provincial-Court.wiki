@@ -1,10 +1,20 @@
+## Pre-campaigning Regulations 2023-07-25 
+
+1. Any qualified elector may pre-campaign.
+2. Pre-campaigning content must be generally respectful, mindful of others, and relate to the election. Non-compliance will not result in premature disqualification; instead, the offending message will simply be removed.
+3. Pre-campaigning may be conducted in channels designated by the chief electoral officer, but may also be conducted elsewhere.
+4. In channels designated by the chief electoral officer, each individual is limited to 1 message every 2 hours.
+5. Campaigning outside of pre-campaign hours is not an offence as regular campaign (for candidates) may begin immediately after pre-campaigning ends.
+6. A person who pre-campaigns is not automatically nominated; individuals wishing to become a candidate must still submit the nomination form.
+7. A person who pre-campaigns is not required to submit for nomination.
+
 ## Writ of Election 2023-07-25
 
 In accordance with part 6, section 2 of the *Vancouver Charter*, a general election must be held in August 2023. The Chief Electoral Officer issues this writ of election for the **General Election 2023-08** to be held as follows:
 
 | Office | Number to be Elected |
-| --- | --- |
-| Mayor | 1 |
+| ---    | ---                  |
+| Mayor  | 1                    |
 
 The schedule for the general election is as follows, in Coordinated Universal Time (UTC):
 
