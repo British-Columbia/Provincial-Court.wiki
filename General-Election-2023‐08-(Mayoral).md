@@ -7,6 +7,7 @@
 5. Campaigning outside of pre-campaign hours is not an offence as regular campaign (for candidates) may begin immediately after pre-campaigning ends.
 6. A person who pre-campaigns is not automatically nominated; individuals wishing to become a candidate must still submit the nomination form.
 7. A person who pre-campaigns is not required to submit for nomination.
+8. Pre-campaigning is a pilot program and may be terminated at any time by an electoral officer. By participating in pre-campaign, you agree as much.
 
 ## Writ of Election 2023-07-25
 
@@ -18,13 +19,13 @@ In accordance with part 6, section 2 of the *Vancouver Charter*, a general elect
 
 The schedule for the general election is as follows, in Coordinated Universal Time (UTC):
 
-| Item | Start Time | End Time |
-| --- | --- | --- |
-| Nomination period | 2023-07-25 12:00 pm | 2023-07-31 12:00 pm |
-| Pre-campaign period | 2023-07-25 12:00 pm | 2023-08-01 12:00 pm |
-| Campaign period | 2023-08-01 12:00 pm | 2023-08-10 6:00 am |
-| Voting period | 2023-08-10 6:00 am | 2023-08-13 10:00 pm |
-| Certification of results | 2023-08-13 | |
+| Item                     | Start Time          | End Time            |
+| ---                      | ---                 | ---                 |
+| Nomination period        | 2023-07-25 12:00 pm | 2023-07-31 12:00 pm |
+| Pre-campaign period      | 2023-07-25 12:00 pm | 2023-08-01 12:00 pm |
+| Campaign period          | 2023-08-01 12:00 pm | 2023-08-10 6:00 am  |
+| Voting period            | 2023-08-10 6:00 am  | 2023-08-13 10:00 pm |
+| Certification of results | 2023-08-13          |                     |
 
 - ### [Nomination Form](https://docs.google.com/forms/d/e/1FAIpQLSfSRV5lrDGmrCoKiz27_cIBMyzBbJOB_A2h6X39lFdQ81qz9g/viewform?usp=sf_link)
 - ### [Electoral Regulations](https://github.com/koala4lif/Vancouver-Municipal-Court/wiki/Electoral-Regulations)
