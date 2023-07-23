@@ -29,3 +29,9 @@ The schedule for the general election is as follows, in Coordinated Universal Ti
 
 - ### [Nomination Form](https://docs.google.com/forms/d/e/1FAIpQLSfSRV5lrDGmrCoKiz27_cIBMyzBbJOB_A2h6X39lFdQ81qz9g/viewform?usp=sf_link)
 - ### [Electoral Regulations](https://github.com/koala4lif/Vancouver-Municipal-Court/wiki/Electoral-Regulations)
+
+### Pre-campaign
+
+- There will be a pre-campaigning pilot for this election.
+- [Pre-campaigning Regulations](https://github.com/koala4lif/Vancouver-Municipal-Court/wiki/General-Election-2023%E2%80%9008-(Mayoral)#pre-campaigning-regulations-2023-07-25) apply.
+- Individuals who choose to participate in pre-campaigning must follow directions given by electoral officers.
