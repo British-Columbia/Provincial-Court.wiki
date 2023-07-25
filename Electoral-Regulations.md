@@ -62,9 +62,7 @@
 
 5. All electoral officers must faithfully and impartially exercise the powers and perform the duties of office and be independent from every candidate.
 
-6. The chief electoral officer must not
-- hold another office or engage in other employment except as Chief Judge; or
-- hold a position with or make a contribution to an individual who is, intends to be, or was a candidate in an election.
+6. All electoral officers must not hold a position with or make a contribution to an individual who is, intends to be, or was a candidate in an election.
 
 ### General staff
 
