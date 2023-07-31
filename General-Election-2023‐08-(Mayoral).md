@@ -1,4 +1,4 @@
-## Notice to Candidates 2023-07-31
+## Voting Notice 2023-07-31
 
 **Advance voting will occur:**
 2023-08-07 6:00 am UTC to
