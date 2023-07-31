@@ -1,3 +1,44 @@
+## Notice to Candidates 2023-07-31
+
+**Advance voting will occur:**
+2023-08-07 6:00 am UTC to
+2023-08-10 6:00 am UTC
+
+**Regular voting will occur:**
+2023-08-10 6:00 am UTC to
+2023-08-13 10:00 pm UTC
+
+**Campaigning is permitted during advance voting but not during regular voting.**
+
+## Candidates Listing
+
+| Candidate | Status | Notes |
+| --- | --- | --- |
+| Loveanaboy | Active | |
+| ZeusimusLukey99 | Active | |
+| iiCryptic_LawMD | Active | |
+| sithmaster921 | Active | |
+| DeltaCaspian | Active | |
+| xtititttxxxiixxitxtt | Active | |
+| NotDebatinglyness | Active | |
+
+## Nomination Results 2023-07-31
+
+| Individual Nominated | Status | Notes |
+| --- | --- | --- |
+| Loveanaboy | Approved |  |
+| ZeusimusLukey99 | Approved | |
+| iiCryptic_LawMD | Approved | |
+| sithmaster921 | Approved | |
+| DeltaCaspian | Approved | |
+| xtititttxxxiixxitxtt | Approved |  |
+| V1nxzx | Declined | Excess of 5 offences |
+| AltKvetching | Declined | No residency | 
+| NotDebatinglyness | Approved | |
+
+- A candidate who wishes to withdraw must do so in accordance with section 20 of the Electoral Regulations.
+- A challenge of the nomination results must be made in accordance with sections 21-26 of the Electoral Regulations.
+
 ## Pre-campaigning Regulations 2023-07-25 
 
 1. Any qualified elector may pre-campaign.
@@ -24,6 +65,7 @@ The schedule for the general election is as follows, in Coordinated Universal Ti
 | Nomination period        | 2023-07-25 12:00 pm | 2023-07-31 12:00 pm |
 | Pre-campaign period      | 2023-07-25 12:00 pm | 2023-08-01 12:00 pm |
 | Campaign period          | 2023-08-01 12:00 pm | 2023-08-10 6:00 am  |
+| Advance voting           | 2023-08-07 6:00 am  | 2023-08-10 6:00 am  |
 | Voting period            | 2023-08-10 6:00 am  | 2023-08-13 10:00 pm |
 | Certification of results | 2023-08-13          |                     |
 
