@@ -12,6 +12,7 @@
 - [Part 6 - Certification](https://github.com/koala4lif/Vancouver-Municipal-Court/wiki/Electoral-Regulations#part-6---certification)
 - [Part 7 - Election Communications and Conduct](https://github.com/koala4lif/Vancouver-Municipal-Court/wiki/Electoral-Regulations#part-7---election-communications-and-conduct)
 - [Part 8 - Election Offences](https://github.com/koala4lif/Vancouver-Municipal-Court/wiki/Electoral-Regulations#part-8---election-offences)
+- [Part 9 - Additional Regulations](https://github.com/koala4lif/Vancouver-Municipal-Court/wiki/Electoral-Regulations#part-9---additional-regulations)
 
 ## Part 1 - Interpretation and Application
 
@@ -359,8 +360,33 @@
 
 64 (1) If a complaint is made in writing and the chief electoral officer decides not to conduct an investigation, the chief electoral officer must notify the complainant in writing of the reasons for the decision.
 
+## Part 9 - Additional Regulations
+
+### Where voting may occur
+
+65. Voting must take place at designated voting places only, which are as follows:
+- City courthouse on the corner of Cardero St. and Pendrell St.;
+- Special Voting Opportunity venues as the chief electoral officer may designate from time to time; and
+- Other voting places as the chief electoral officer may designate from time to time.
+
+### Conduct at Voting Places
+
+66. There is absolutely no obstructing access to the voting places at any time.
+
+67. There is absolutely no campaigning at or in the vicinity of voting places.
+
+68. There is no loitering inside the voting places. 
+
+### Entering Voting Places
+
+69. During voting hours, voters are only allowed inside the building of a voting place to cast their vote, and must exit the building of a voting place as soon as their vote is cast.
+
+70. Observers or spectators are to remain outside the building of a voting place.
+
+70 (1) When there is 60 minutes or less to the scheduled time when the polls close, individuals may observe inside the building of a voting place.
+
 ---
 
-**REVISED JULY 12, 2023**
+**REVISED AUGUST 7, 2023**
 
 [Back to top](https://github.com/koala4lif/Vancouver-Municipal-Court/wiki/Electoral-Regulations#contents)
