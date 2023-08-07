@@ -14,13 +14,13 @@
 
 | Candidate | Status | Notes |
 | --- | --- | --- |
-| Loveanaboy | Active | |
-| ZeusimusLukey99 | Active | |
-| iiCryptic_LawMD | Active | |
-| sithmaster921 | Active | |
-| DeltaCaspian | Active | |
-| xtititttxxxiixxitxtt | Active | |
-| NotDebatinglyness | Active | |
+| Loveanaboy | On ballot | |
+| ZeusimusLukey99 | On ballot| |
+| iiCryptic_LawMD | On ballot| |
+| sithmaster921 | On ballot| |
+| DeltaCaspian | On ballot| |
+| xtititttxxxiixxitxtt | On ballot| |
+| NotDebatinglyness | On ballot| |
 
 ## Nomination Results 2023-07-31
 
