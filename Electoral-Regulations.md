@@ -198,9 +198,28 @@
 
 34. The chief electoral officer may prescribe additional or replacement directives and regulations respecting individuals who may be present at a voting place for particular voting places at any time before or during voting hours.
 
-34 (1) Including designating areas which are considered to be in the vicinity of a voting place.
+### Where voting may occur
 
-34 (2) Including designating areas where individuals may spectate voting proceedings, and the rules for said spectators.
+34 (1) Voting must take place at designated voting places only, which are as follows:
+- City courthouse on the corner of Cardero St. and Pendrell St.;
+- Special Voting Opportunity venues as the chief electoral officer may designate from time to time; and
+- Other voting places as the chief electoral officer may designate from time to time.
+
+### Conduct at Voting Places
+
+34 (2) There is absolutely no obstructing access to the voting places at any time.
+
+34 (3) There is absolutely no campaigning at or in the vicinity of voting places.
+
+34 (4) There is no loitering inside the voting places. 
+
+### Entering Voting Places
+
+34 (5) During voting hours, voters are only allowed inside the building of a voting place to cast their vote, and must exit the building of a voting place as soon as their vote is cast.
+
+34 (6) Observers or spectators are to remain outside the building of a voting place.
+
+34 (7) When there is 60 minutes or less to the scheduled time when the polls close, individuals may observe inside the building of a voting place.
 
 ### Alternative voting options
 
@@ -362,31 +381,8 @@
 
 ## Part 9 - Additional Regulations
 
-### Where voting may occur
-
-65. Voting must take place at designated voting places only, which are as follows:
-- City courthouse on the corner of Cardero St. and Pendrell St.;
-- Special Voting Opportunity venues as the chief electoral officer may designate from time to time; and
-- Other voting places as the chief electoral officer may designate from time to time.
-
-### Conduct at Voting Places
-
-66. There is absolutely no obstructing access to the voting places at any time.
-
-67. There is absolutely no campaigning at or in the vicinity of voting places.
-
-68. There is no loitering inside the voting places. 
-
-### Entering Voting Places
-
-69. During voting hours, voters are only allowed inside the building of a voting place to cast their vote, and must exit the building of a voting place as soon as their vote is cast.
-
-70. Observers or spectators are to remain outside the building of a voting place.
-
-70 (1) When there is 60 minutes or less to the scheduled time when the polls close, individuals may observe inside the building of a voting place.
-
 ---
 
-**REVISED AUGUST 7, 2023**
+**REVISED AUGUST 11, 2023**
 
 [Back to top](https://github.com/koala4lif/Vancouver-Municipal-Court/wiki/Electoral-Regulations#contents)
