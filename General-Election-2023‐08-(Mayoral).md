@@ -16,11 +16,11 @@
 | --- | --- | --- |
 | Loveanaboy | On ballot | |
 | ZeusimusLukey99 | On ballot| |
-| iiCryptic_LawMD | On ballot| |
+| iiCryptic_LawMD | On ballot| Notice of contravention 2023-08-11 (section 43) |
 | sithmaster921 | On ballot| |
 | DeltaCaspian | On ballot| |
 | xtititttxxxiixxitxtt | On ballot| |
-| NotDebatinglyness | On ballot| |
+| NotDebatinglyness | On ballot| Notice of contravention 2023-08-11 (section 48) |
 
 ## Nomination Results 2023-07-31
 
