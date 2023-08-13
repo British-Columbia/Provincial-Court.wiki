@@ -1,3 +1,41 @@
+## Voting Results Certified 2023-08-13
+
+The Chief Electoral Officer certifies and returns the voting results of the General Election 2023-08 (Mayoral) as follows:
+
+| Candidate | Votes |
+| --- | --- |
+| sithmaster921 | 95 |
+| NotDebatinglyness | 33 |
+| iiCryptic_LawMD | 22 |
+| Loveanaboy | 13 |
+| DeltaCaspian | 9 |
+| xtititttxxxiixxitxtt | 5 |
+| ZeusimusLukey99 | 0 |
+
+
+| Turnout: | 181 |
+| --- | --- |
+| Valid votes cast: | 177 |
+| Spoiled ballots: | 4 |
+
+### Candidate Elected
+
+**Office of the Mayor (1 elected)**
+```
+sithmaster921
+```
+
+### Beginning and End of Terms
+
+The Chief Electoral Officer further declares that:
+
+- The individual elected begins to hold office from the time they take their oath, which shall be no earlier than 2023-08-13 10:00 pm UTC and no later than 2023-08-20 10:00 pm UTC, until 2023-12-17 10:00 pm UTC or until resignation or removal from office.
+- The incumbent Mayor and Deputy Mayor cease to hold office at 2023-08-13 10:00 pm UTC.
+
+### Challenge of Certification
+
+A challenge of this final certification must be received by the Chief Electoral Officer on or before 2023-08-16, with the signature of at least 10 voters, and clearly stating the grounds of said challenge under the *Vancouver Charter*.
+
 ## Voting Notice 2023-07-31
 
 **Advance voting will occur:**
