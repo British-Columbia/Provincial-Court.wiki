@@ -143,7 +143,7 @@
 
 ### Withdrawal of candidate
 
-20. At any time up until 48 hours before the start of voting, a candidate may withdraw from the election by contacting the chief electoral officer.
+20. At any time up until 24 hours before the start of voting, a candidate may withdraw from the election by contacting the chief electoral officer.
 
 ### Challenge of candidate 
 
