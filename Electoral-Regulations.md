@@ -354,7 +354,7 @@
 - purport to nominate an individual for an election without authority to do so, or
 - publish or cause to be published a false statement that an individual had been nominated.
 
-### Offences in relation to candidates
+### Offences in relation to withdrawals 
 
 60. An individual or organization must not 
 - purport to withdraw a candidate from an election without authority to do so, or
@@ -379,7 +379,23 @@
 
 64 (1) If a complaint is made in writing and the chief electoral officer decides not to conduct an investigation, the chief electoral officer must notify the complainant in writing of the reasons for the decision.
 
+### Offences in relation to campaign staff and candidates
+
+65. A candidate bears responsibility for the actions and conduct of individuals acting under his or her direction.
+
+66. A candidate is vicariously liable to any violations of these Regulations or electoral laws by an individual acting under the direction of said candidate.
+
+67. An individual who appears, in the discretion of an electoral officer, to be ostensibly or genuinely acting on behalf of a candidate is be deemed to be acting under the direction of said candidate for the purposes of these Regulations.
+
+68. A candidate who knows or reasonably ought to know that an individual acting under his or her direction has, is, or will violate these Regulations or electoral laws has a responsibility to take adequate and reasonable steps to instruct that individual of the Regulation or law in question
+
+
 ## Part 9 - Additional Regulations
+
+### accounts
+
+. 
+
 
 ---
 
