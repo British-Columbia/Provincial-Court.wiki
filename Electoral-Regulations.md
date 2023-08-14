@@ -20,6 +20,7 @@
 
 1. In this Regulation,
 
+- "alternate account" means any Roblox account that is not the individual's primary account;
 - "by-election" means an election other than one conducted as part of a general election;
 - "campaign period" means the period between when the election is called and the close of final voting for the election;
 - "candidate" means an individual whose nomination in relation to an election was approved by an electoral officer;
@@ -40,6 +41,7 @@
   - to otherwise intimidate an individual or to threaten to do anything that is otherwise intimidation of an individual;
 - "nomination documents" means the documents required by an electoral officer for a nomination to be approved;
 - "nomination period" means the period established by the chief electoral officer during which nominations for an election are accepted;
+- "primary account" means the Roblox account an individual uses the majority of the time;
 - "political party" means an organization that has as a primary purpose the fielding of candidates for any election;
 - "voter" means an individual who meets the qualifications to vote under the pt. 6, s. 2 of the *Vancouver Charter* and this Regulation;
 - "voting" means to cast a ballot;
@@ -110,6 +112,7 @@
 15. To be qualified for nomination as a candidate for an election, an individual must
 - qualify as a voter under Part 3,
 - be at least 13 years of age,
+- nominate using only the individual's primary account,
 - not be convicted of a crime,
 - not be charged with an indictable offence,
 - not be charged with more than five offences,
@@ -265,7 +268,9 @@
 - before the nomination period, and
 - during the campaign period.
 
-43. An individual must not campaign outside of the campaign hours established by the chief electoral officer.
+43. A candidate must not campaign outside of the campaign hours established by the chief electoral officer.
+
+43 (1) This section does not apply to supporters of the candidate or the candidate's campaign staff.
 
 ### Advertisements
 
@@ -379,7 +384,7 @@
 
 64 (1) If a complaint is made in writing and the chief electoral officer decides not to conduct an investigation, the chief electoral officer must notify the complainant in writing of the reasons for the decision.
 
-### Offences in relation to campaign staff and candidates
+### Offences in relation to candidates and others
 
 65. A candidate bears responsibility for the actions and conduct of individuals acting under his or her direction.
 
@@ -387,18 +392,30 @@
 
 67. An individual who appears, in the discretion of an electoral officer, to be ostensibly or genuinely acting on behalf of a candidate is be deemed to be acting under the direction of said candidate for the purposes of these Regulations.
 
-68. A candidate who knows or reasonably ought to know that an individual acting under his or her direction has, is, or will violate these Regulations or electoral laws has a responsibility to take adequate and reasonable steps to instruct that individual of the Regulation or law in question
+68. A candidate who knows or reasonably ought to know that an individual acting under his or her direction has, is, or will violate these Regulations or electoral laws has a responsibility to:
 
+- notify that individual that his or her conduct offends a Regulation or electoral law;
+- take adequate and reasonable steps to prevent the offence from occurring within the reasonable purview of the candidate;
+- notify an electoral officer as soon as the candidate foresees or reasonably ought to foresee that a violation of these Regulations or electoral laws is about to occur, has occurred, or will occur.
+
+69. Where an individual acting on behalf of a candidate is deemed to have violated these Regulations or electoral laws, he or she is subject to the same penalties as if the candidate violated the same Regulations or electoral laws. 
 
 ## Part 9 - Additional Regulations
 
-### accounts
+### Only primary accounts may participate
 
-. 
+70. Only an individual's primary account may be a candidate or act as staff for a candidate.
 
+71. Upon the request of an electoral officer, an individual who has nominated themselves to be a candidate, is a candidate, or is staff for a candidate must demonstrate to the electoral officer that they are using their primary account.
+
+72. Where an electoral officer has made a lawful request under section 71, received an adequate response, but is still not satisfied that an individual is in fact using their primary account, he or she may request advice from City Council or a third-party investigator.
+
+73. If an individual, upon being served a lawful request under section 71 by an electoral officer, fails to respond or refuses to demonstrate what is described in section 71, that individual forfeits being a nominee to be a candidate, a candidate, or staff for a candidate, as the case might be.
+
+73 (1) An individual is deemed to have failed to produce a response if they do not respond within 48 hours of a lawful request under section 71.
 
 ---
 
-**REVISED AUGUST 11, 2023**
+**REVISED AUGUST 13, 2023**
 
 [Back to top](https://github.com/koala4lif/Vancouver-Municipal-Court/wiki/Electoral-Regulations#contents)
