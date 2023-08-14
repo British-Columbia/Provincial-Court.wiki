@@ -43,7 +43,7 @@
 - "political party" means an organization that has as a primary purpose the fielding of candidates for any election;
 - "voter" means an individual who meets the qualifications to vote under the pt. 6, s. 2 of the *Vancouver Charter* and this Regulation;
 - "voting" means to cast a ballot;
-- "voting place" means the areas of and in the vicinity of the city courthouse established as an place where voting may occur during voting hours;
+- "voting place" means the areas of and in the vicinity of the city courthouse and other places established as a place where voting may occur during voting hours;
 - "voting hours" means the hours established by the chief electoral officer during which voting may occur;
 - "writ of election" means, in relation to an election, a written order of the chief electoral officer to conduct an election;
 
