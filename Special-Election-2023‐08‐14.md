@@ -8,7 +8,7 @@ Close 2023-08-20 11:00 pm
 Open 2023-08-17 11:00 pm
 Close 2023-08-20 11:00 pm
 
-*Campaining will be permitted during the voting period for this election, provided all other Regulations are observed.*
+*Campaigning will be permitted during the voting period for this election, provided all other Regulations are observed.*
 
 ## Candidates Listing
 
