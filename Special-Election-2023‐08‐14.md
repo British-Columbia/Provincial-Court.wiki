@@ -1,3 +1,15 @@
+## Campaigning and Voting Notice 2023-08-15
+
+**Campaign period (UTC)**
+Open 2023-08-15 11:30 pm 
+Close 2023-08-20 11:00 pm
+
+**Voting period (UTC)**
+Open 2023-08-17 11:00 pm
+Close 2023-08-20 11:00 pm
+
+*Campaining will be permitted during the voting period for this election, provided all other Regulations are observed.*
+
 ## Candidates Listing
 
 | Candidate | Status | Notes |
