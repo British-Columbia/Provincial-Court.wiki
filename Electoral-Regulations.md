@@ -392,9 +392,9 @@
 
 67. An individual who appears, in the discretion of an electoral officer, to be ostensibly or genuinely acting on behalf of a candidate is be deemed to be acting under the direction of said candidate for the purposes of these Regulations.
 
-68. A candidate who knows or reasonably ought to know that an individual acting under his or her direction has, is, or will violate these Regulations or electoral laws has a responsibility to:
+68. A candidate who knows or reasonably ought to know that an individual acting under his or her direction has violated, is violating, or will violate these Regulations or electoral laws has a responsibility to:
 
-- notify that individual that his or her conduct offends a Regulation or electoral law;
+- notify that individual that his or her conduct offended, offends, or will offend a Regulation or electoral law;
 - take adequate and reasonable steps to prevent the offence from occurring within the reasonable purview of the candidate;
 - notify an electoral officer as soon as the candidate foresees or reasonably ought to foresee that a violation of these Regulations or electoral laws is about to occur, has occurred, or will occur.
 
