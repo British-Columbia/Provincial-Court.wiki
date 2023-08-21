@@ -1,3 +1,41 @@
+## Voting Results Certified 2023-08-21
+
+The Chief Electoral Officer certifies and returns the voting results of the Special Election 2023‐08‐14 as follows:
+
+| Candidate           | Votes |
+| ---                 | ---   |
+| Shibe_R6            | 28    |
+| Doulx               | 10    |
+| myao2211            | 4     |
+| RealDudeStarTheBest | 4     |
+| JumboBlueLaws11158z | 3     |
+| OreoXapple          | 3     |
+| adamratt            | 1     |
+| GoProDojoTM         | 0     |
+
+
+| Turnout:            | 56    |
+| ---                 | ---   |
+| Valid votes cast:   | 53    |
+| Spoiled ballots:    | 3     |
+
+### Candidate Elected
+
+**Office of Councillor (1 elected)**
+```
+Shibe_R6
+```
+
+### Beginning and End of Terms
+
+The Chief Electoral Officer further declares that:
+
+- The individual elected begins to hold office from the time they take their oath, which shall be no earlier than 2023-08-21 10:00 pm UTC and no later than 2023-08-28 10:00 pm UTC, until 2023-10-15 10:00 pm UTC or until resignation or removal from office.
+
+### Challenge of Certification
+
+A challenge of this final certification must be received by the Chief Electoral Officer on or before 2023-08-24, with the signature of at least 10 voters, and clearly stating the grounds of said challenge under the *Vancouver Charter*.
+
 ## Campaigning and Voting Notice 2023-08-15
 
 **Campaign period (UTC)**<br>
