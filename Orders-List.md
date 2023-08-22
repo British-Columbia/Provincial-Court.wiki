@@ -1,12 +1,14 @@
-## Orders 2023-07-24 - Destruction of Electoral Material for the Special Election 2023-07-13
+## Destruction of Electoral Material
 
-Whereas the deadline to challenge the final certification for the Special Election 2023-07-13 was on or before 2023-07-23.
-
-Whereas the Chief Electoral Officer has not received such a challenge in writing before the deadline.
-
-Therefore, it is ordered that electoral officers begin destroying electoral material for the Special Election 2023-07-13, including:
+The deadline to challenge the final certification of any election is 3 days after it is certified. If the chief electoral officer has not received such a challenge in writing before the deadline, he may order the destruction of electoral materials, including:
 - personal information collected for the administration of said election,
 - campaigning materials produced during said election, and
 - ballots.
 
-It is further ordered that publications, announcements, and documentation of said election be preserved.
+Publications, announcements, and documentation of an election are to be preserved.
+
+| Election | Deadline to challenge | Scheduled destruction date | 
+| --- | --- | --- |
+| Special Election 2023-07-13 | 2023-07-23 | 2023-07-24 |
+| General Election 2023‐08 (Mayoral) | 2023-08-16 | 2023-08-21 |
+| Special Election 2023-08-14 | 2023-08-24 | 2023-08-25 |
