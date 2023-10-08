@@ -2,14 +2,14 @@
 
 | Candidate | Status | Notes |
 | --- | --- | --- |
-| LuasPlayz | On ballot| |
+| LuasPlayz | On ballot| Notice of contravention 2023-10-08 (section 47)|
 | dylatk1 | On ballot| |
 | Shibe_R6 | On ballot| |
 | Loveanaboy | On ballot| |
 | cart414414 | On ballot| |
 | JumboBlueLaws11158z | On ballot| |
 | S3aWo1fz | On ballot| |
-| myao2211 | On ballot| |
+| myao2211 | On ballot| Notice of contravention 2023-10-08 (section 47)|
 | Vincentncnnc | On ballot| |
 | Amer1canValor | On ballot| |
 | adamratty | On ballot| |
