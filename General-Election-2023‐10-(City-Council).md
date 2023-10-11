@@ -51,7 +51,7 @@ The schedule for the general election is as follows, in Coordinated Universal Ti
 | ---                      | ---                 | ---                 |
 | Nomination period        | 2023-10-03 3:00 pm  | 2023-10-06 3:00 pm  |
 | Campaign period          | 2023-10-07 9:00 pm  | 2023-10-11 9:00 pm  |
-| Voting period            | 2023-10-11 9:00 pm  | 2023-10-14 9:00 pm  |
+| Voting period            | 2023-10-12          | 2023-10-14          |
 | Certification of results | 2023-10-15          |                     |
 
 - ### [Nomination Form](https://docs.google.com/forms/d/e/1FAIpQLScoiQX9QxID2er9AGL_M5iV099guVKN3Gd2J6y_EM_jd9dNdQ/viewform?usp=sf_link)
