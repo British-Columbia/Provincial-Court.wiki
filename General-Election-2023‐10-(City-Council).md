@@ -11,7 +11,7 @@
 | S3aWo1fz | On ballot| |
 | myao2211 | On ballot| Notice of contravention 2023-10-08 (section 47)|
 | Vincentncnnc | On ballot| |
-| Amer1canValor | On ballot| |
+| Amer1canValor | On ballot| Notice of contravention 2023-10-11 (section 42)|
 | adamratty | On ballot| |
 | jaydevloper | On ballot| |
 | Vinnyvxx | On ballot| |
