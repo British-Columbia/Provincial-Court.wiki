@@ -10,7 +10,7 @@
 | JumboBlueLaws11158z | On ballot| |
 | S3aWo1fz | On ballot| |
 | myao2211 | On ballot| Notice of contravention 2023-10-08 (section 47)|
-| Vincentncnnc | On ballot| |
+| Vincentncnnc | On ballot| Notice of contravention 2023-10-13 (section 42)|
 | Amer1canValor | On ballot| Notice of contravention 2023-10-11 (section 42)|
 | adamratty | On ballot| |
 | jaydevloper | On ballot| |
