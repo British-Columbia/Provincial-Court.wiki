@@ -1,6 +1,6 @@
 ## Voting Results Certified 2023-10-15
 
-The Chief Electoral Officer certifies and returns the voting results of the General Election 2023-08 (Mayoral) as follows:
+The Chief Electoral Officer certifies and returns the voting results of the General Election 2023-10 (City Council) as follows:
 
 | Candidate | Votes |
 | --- | --- |
