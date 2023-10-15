@@ -1,3 +1,58 @@
+## Voting Results Certified 2023-10-15
+
+The Chief Electoral Officer certifies and returns the voting results of the General Election 2023-08 (Mayoral) as follows:
+
+| Candidate | Votes |
+| --- | --- |
+| myao2211 | 9 |
+| Shibe_R6 | 9 |
+| S3aWo1fz | 8 |
+| Amer1canValor| 7|
+| cart414414 | 4 |
+| dylatk1 | 4 |
+| Vinnyvxx | 3 |
+| JumboBlueLaws11158z | 3 |
+| Loveanaboy | 2 |
+| LuasPlayz | 1 |
+| Vincentncnnc | 1 |
+| adamratty | 0 |
+| jaydevloper | 0 |
+
+| Turnout: | 52 |
+| --- | --- |
+| Valid votes cast: | 51 |
+| Spoiled ballots: | 1 |
+
+### Candidate Elected
+
+**Office of the Councillor (9 elected)**
+```
+myao2211 
+Shibe_R6 
+S3aWo1fz 
+Amer1canValor
+cart414414 
+dylatk1 
+Vinnyvxx 
+JumboBlueLaws11158z 
+Loveanaboy 
+```
+
+### Vacancy
+
+Due to a tie, LuasPlayz (with 1 vote) and Vincentncnnc (with 1 vote) were not elected and 1 seat is vacant. A future election will fill the remaining seat.
+
+### Beginning and End of Terms
+
+The Chief Electoral Officer further declares that:
+
+- The individual elected begins to hold office from the time they take their oath, which shall be no earlier than 2023-10-15 1:00 am UTC and no later than 2023-10-22 1:00 am UTC, until 2024-02-18 12:00 pm UTC or until resignation or removal from office.
+- The incumbent Councillors cease to hold office at 2023-10-15 1:00 am UTC.
+
+### Challenge of Certification
+
+A challenge of this final certification must be received by the Chief Electoral Officer on or before 2023-10-18, with the signature of at least 10 voters, and clearly stating the grounds of said challenge under the *Vancouver Charter*.
+
 ## Candidates Listing
 
 | Candidate | Status | Notes |
