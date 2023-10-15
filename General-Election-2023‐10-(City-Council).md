@@ -25,7 +25,7 @@ The Chief Electoral Officer certifies and returns the voting results of the Gene
 
 ### Candidates Elected
 
-**Office of the Councillor (9 elected)**
+**Office of Councillor (9 elected)**
 ```
 myao2211 
 Shibe_R6 
