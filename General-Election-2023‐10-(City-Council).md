@@ -46,7 +46,7 @@ Due to a tie, LuasPlayz (with 1 vote) and Vincentncnnc (with 1 vote) were not el
 
 The Chief Electoral Officer further declares that:
 
-- The individual elected begins to hold office from the time they take their oath, which shall be no earlier than 2023-10-15 1:00 am UTC and no later than 2023-10-22 1:00 am UTC, until 2024-02-18 12:00 pm UTC or until resignation or removal from office.
+- The individuals elected begin to hold office from the time they take their oath, which shall be no earlier than 2023-10-15 1:00 am UTC and no later than 2023-10-22 1:00 am UTC, until 2024-02-18 12:00 pm UTC or until resignation or removal from office.
 - The incumbent Councillors cease to hold office at 2023-10-15 1:00 am UTC.
 
 ### Challenge of Certification
