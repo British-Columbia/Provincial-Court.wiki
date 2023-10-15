@@ -23,7 +23,7 @@ The Chief Electoral Officer certifies and returns the voting results of the Gene
 | Valid votes cast: | 51 |
 | Spoiled ballots: | 1 |
 
-### Candidate Elected
+### Candidates Elected
 
 **Office of the Councillor (9 elected)**
 ```
