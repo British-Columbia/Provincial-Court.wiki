@@ -18,4 +18,4 @@ Accordingly, we are now collecting votes from residents on the following questio
 
 - Voting closes on 2023-10-29 at 7:00 pm UTC 
 
-*This is not a writ of election. A recall election is triggered only if more residents vote "approve" than vote for "not approve".*
+*This is not a writ of election. A recall election is triggered only if more residents vote "approve" than vote "not approve".*
