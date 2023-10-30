@@ -1,4 +1,4 @@
-# Recall Results 2023-10-29
+## Recall Results 2023-10-29
 
 As of 2023-10-29 7:00 pm UTC, the standing total is as follows:
 
@@ -11,7 +11,7 @@ As of 2023-10-29 7:00 pm UTC, the standing total is as follows:
 
 Accordingly, the recall petition is successful and a recall election is triggered. Details [here](https://github.com/koala4lif/Vancouver-Municipal-Court/wiki/Special-Election-2023%E2%80%9010%E2%80%9029).
 
-# Petition for Recall 2023-10-27
+## Petition for Recall 2023-10-27
 
 Pursuant to part 6, s. 3 of the *Vancouver Charter*, the body of electoral officers has approved the following petition for recall:
 
