@@ -1,15 +1,15 @@
-# 2023-10-29
+# Recall Results 2023-10-29
 
 As of 2023-10-29 7:00 pm UTC, the standing total is as follows:
 
 > **Do you __approve (☑️)__ or do you __not approve (❌)__ of the petition for recall of Councillor cart414414?`**
 
-| Turnout: | | X | 
+| Turnout: | | 75 | 
 | --- | --- |  --- |
-| Approve | ☑️ | X |
-| Not approve | ❌| X |
+| Approve | ☑️ | 68 |
+| Not approve | ❌| 7 |
 
-Accordingly, the recall petition...
+Accordingly, the recall petition is successful and a recall election is triggered. Details [here](https://github.com/koala4lif/Vancouver-Municipal-Court/wiki/Special-Election-2023%E2%80%9010%E2%80%9029).
 
 # Petition for Recall 2023-10-27
 
