@@ -1,3 +1,27 @@
+## Candidates Listing
+
+| Candidate | Status | Notes |
+| --- | --- | --- |
+| cart414414           | Active | |
+| OhioAtm              | Active | |
+| DroidsGalore         | Active | |
+| Dakota_303           | Active | |
+| adamratty            | Active | |
+
+## Nomination Results 2023-11-01
+
+| Individual Nominated | Status    | Notes              |
+| ---                  | ---       | ---                |
+| cart414414           | Automatic | *Vancouver Charter* part 6, s. 3  |
+| 10335                | Declined  | No residency       |
+| OhioAtm              | Approved  |                    |
+| DroidsGalore         | Approved  |                    |
+| Dakota_303           | Approved  |                    |
+| adamratty            | Approved  |                    |
+
+- A candidate who wishes to withdraw must do so in accordance with section 20 of the Electoral Regulations.
+- A challenge of the nomination results must be made in accordance with sections 21-26 of the Electoral Regulations.
+ 
 ## Writ of Election 2023-10-29
 
 This writ of election is the result of [Recall Petition 2023‐10‐27](https://github.com/koala4lif/Vancouver-Municipal-Court/wiki/Recall-Petition-2023%E2%80%9010%E2%80%9027). In accordance with part 6, section 2 of the *Vancouver Charter*, the Chief Electoral Officer issues this writ of election for a **special election** to be held as follows:
