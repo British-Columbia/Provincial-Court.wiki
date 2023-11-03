@@ -36,7 +36,7 @@ The schedule for the special election is as follows, in Coordinated Universal Ti
 | ---                      | ---                 | ---                 |
 | Nomination period        | 2023-10-30 2:30 am  | 2023-11-01 5:00 pm  |
 | Campaign period          | 2023-11-01 9:00 pm  | 2023-11-03 9:00 pm  |
-| Voting period            | 2023-11-03 10:00 pm | 2023-11-05 11:00 pm |
+| Voting period            | 2023-11-03 10:20 pm | 2023-11-05 11:00 pm |
 | Certification of results | 2023-11-05          |                     |
 
 - ### [Nomination Form](https://docs.google.com/forms/d/e/1FAIpQLSc2-iJdLyCjdHf-z9scXrX8ooYVOBhEAiBLXF6ZWIeFr9WGFw/viewform?usp=sf_link)
