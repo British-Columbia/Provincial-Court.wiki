@@ -4,7 +4,7 @@
 | --- | --- | --- |
 | cart414414           | Active | |
 | OhioAtm              | Active | |
-| DroidsGalore         | Active | |
+| DroidsGalore         | Disqualified 2023-11-06 | Campaigning outside campaign period |
 | Dakota_303           | Active | |
 | adamratty            | Active | |
 
