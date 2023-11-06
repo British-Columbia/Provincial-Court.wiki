@@ -26,7 +26,7 @@ cart414414
 
 The Chief Electoral Officer further declares that:
 
-- `Dakota_303` begin to hold office from the time they take their oath, which shall be no earlier than 2023-11-06 6:00 pm UTC and no later than 2023-10-13 6:00 pm UTC, until 2024-02-18 12:00 pm UTC or until resignation or removal from office.
+- `Dakota_303` begin to hold office from the time they take their oath, which shall be no earlier than 2023-11-06 6:00 pm UTC and no later than 2023-11-13 6:00 pm UTC, until 2024-02-18 12:00 pm UTC or until resignation or removal from office.
 - `cart414414` continues to hold office, without the need to renew their oath, until 2024-02-18 12:00 pm UTC or until resignation or removal from office.
 
 ### Challenge of Certification
