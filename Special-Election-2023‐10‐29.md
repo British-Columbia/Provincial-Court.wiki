@@ -1,3 +1,38 @@
+## Voting Results Certified 2023-11-06
+
+The Chief Electoral Officer certifies and returns the voting results of the Special Election 2023‐10‐29 as follows:
+
+| Candidate | Votes |
+| --- | --- |
+| Dakota_303           | 27 | 
+| cart414414           | 11 | 
+| OhioAtm              | 7 | 
+| adamratty            | 7 | 
+
+| Turnout: | 58 |
+| --- | --- |
+| Valid votes cast: | 52 |
+| Spoiled ballots: | 6 |
+
+### Candidates Elected
+
+**Office of Councillor (2 elected)**
+```
+Dakota_303           
+cart414414           
+```
+
+### Beginning and End of Terms
+
+The Chief Electoral Officer further declares that:
+
+- `Dakota_303` begin to hold office from the time they take their oath, which shall be no earlier than 2023-11-06 6:00 pm UTC and no later than 2023-10-13 6:00 pm UTC, until 2024-02-18 12:00 pm UTC or until resignation or removal from office.
+- `cart414414` continues to hold office, without the need to renew their oath, until 2024-02-18 12:00 pm UTC or until resignation or removal from office.
+
+### Challenge of Certification
+
+A challenge of this final certification must be received by the Chief Electoral Officer on or before 2023-10-18, with the signature of at least 10 voters, and clearly stating the grounds of said challenge under the *Vancouver Charter*.
+
 ## Candidates Listing
 
 | Candidate | Status | Notes |
