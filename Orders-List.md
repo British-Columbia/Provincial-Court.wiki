@@ -13,3 +13,4 @@ Publications, announcements, and documentation of an election are to be preserve
 | General Election 2023‐08 (Mayoral) | 2023-08-16 | 2023-08-21 |
 | Special Election 2023-08-14 | 2023-08-24 | 2023-08-25 |
 | General Election 2023‐10 (City Council) | 2023-10-18 | 2023-10-19 |
+| Special Election 2023‐10‐29 | 2023-11-09 | 2023-11-10 |
