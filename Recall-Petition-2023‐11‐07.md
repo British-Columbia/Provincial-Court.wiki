@@ -2,7 +2,7 @@
 
 As of 2023-11-09 4:30 am UTC, the standing total is as follows:
 
-> **Do you __approve (☑️)__ or do you __not approve (❌)__ of the petition for recall of Councillor cart414414?`**
+> **Do you __approve (☑️)__ or do you __not approve (❌)__ of the petition for recall of Councillor cart414414?**
 
 | Turnout: | | 74 | 
 | --- | --- |  --- |
