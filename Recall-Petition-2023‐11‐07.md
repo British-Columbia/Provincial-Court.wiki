@@ -9,7 +9,7 @@ As of 2023-11-09 4:30 am UTC, the standing total is as follows:
 | Approve | ☑️ | 63 |
 | Not approve | ❌| 11 |
 
-The recall petition having been approved by a sufficient number of residents according to the *Vancouver Charter*, a recall election is triggered. Details [here]
+The recall petition having been approved by a sufficient number of residents according to the *Vancouver Charter*, a recall election is triggered. Details [here](https://github.com/koala4lif/Vancouver-Municipal-Court/wiki/Special-Election-2023%E2%80%9011%E2%80%9009#writ-of-election-2023-11-09)
 
 ## Petition for Recall 2023-11-07
 
