@@ -1,3 +1,16 @@
+## Recall Results 2023-11-09
+
+As of 2023-11-09 4:30 am UTC, the standing total is as follows:
+
+> **Do you __approve (☑️)__ or do you __not approve (❌)__ of the petition for recall of Councillor cart414414?`**
+
+| Turnout: | | 74 | 
+| --- | --- |  --- |
+| Approve | ☑️ | 63 |
+| Not approve | ❌| 11 |
+
+The recall petition having been approved by a sufficient number of residents according to the *Vancouver Charter*, a recall election is triggered. Details [here]
+
 ## Petition for Recall 2023-11-07
 
 Pursuant to part 6, s. 3 of the *Vancouver Charter*, the body of electoral officers has approved the following petition for recall:
