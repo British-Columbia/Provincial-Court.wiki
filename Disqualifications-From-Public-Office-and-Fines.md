@@ -1,9 +1,10 @@
 ## Disqualifications From Public Office
 
-| Individual Disqualified | Status | Violation | Issuance Date | Expiry Date |
-| --- | --- | --- | --- | --- |
-| NotDebatinglyness | Active | Section 62 | 2023-08-13 | 2023-12-31 |
-| Cheif15092009 | Active | Section 62 | 2023-08-13 | 2023-12-31 |
+| Individual Disqualified | Violation (Act/Regs) | Violation (Section) | Issuance Date | Expiry Date | Notes |
+| --- | --- | --- | --- | --- | --- |
+| NotDebatinglyness | Electoral Regulations  | s. 62 | 2023-08-13 | 2023-12-31 | |
+| Cheif15092009 | Electoral Regulations  | s. 62 | 2023-08-13 | 2023-12-31 | |
+| cart414414 | *Vancouver Charter* | Part 4, s. 1 | 2023-11-10 | 2024-11-10 | [Details](https://github.com/koala4lif/Vancouver-Municipal-Court/wiki/Orders-List#notice-of-disqualification-from-public-office---cart414414) |
 
 ## Fines
 
