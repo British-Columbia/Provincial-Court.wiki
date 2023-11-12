@@ -15,7 +15,7 @@ The recall petition having been approved by a sufficient number of residents acc
 
 Pursuant to part 6, s. 3 of the *Vancouver Charter*, the body of electoral officers has approved the following petition for recall:
 
-## Recall of Councillor cart414414
+### Recall of Councillor cart414414
 
 **Petitioner:** `zli_c`
 
