@@ -2,7 +2,7 @@
 
 Pursuant to part 6, s. 3 of the *Vancouver Charter*, the body of electoral officers has denied the following petition for recall:
 
-## Recall of Councillor JumboBlueLaws11158z 
+### Recall of Councillor JumboBlueLaws11158z 
 
 **Petitioner:** `cart414414`
 
