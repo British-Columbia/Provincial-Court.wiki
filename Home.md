@@ -20,4 +20,4 @@ The Vancouver Municipal Court is responsible for administering elections under t
 
 - [Electoral Regulations](https://github.com/koala4lif/Vancouver-Municipal-Court/wiki/Electoral-Regulations)
 - [Election Schedules](https://github.com/koala4lif/Vancouver-Municipal-Court/wiki/Election-Schedules)
-- [Petition for Recall (Fillable PDF)](https://trello.com/1/cards/65515eb819216e6a004c8ff1/attachments/65515ebb4ecafafde5ea06a7/download/Petition_for_Recall_Fillable.pdf)
+- [Petition for Recall (Fillable PDF)](https://trello.com/1/cards/65515eb819216e6a004c8ff1/attachments/65518e2f503088f6e320b59c/download/Petition_for_Recall_Fillable.pdf)
