@@ -1,3 +1,36 @@
+## Voting Results Certified 2023-11-14
+
+The Chief Electoral Officer certifies and returns the voting results of the Special Election 2023‐11‐09 as follows:
+
+| Candidate           | Votes |
+| ---                 | ---   |
+| rpqu                | 25    |
+| OhioAtm             | 1     |
+
+
+
+| Turnout:            | 31    |
+| ---                 | ---   |
+| Valid votes cast:   | 26    |
+| Spoiled ballots:    | 5     |
+
+### Candidate Elected
+
+**Office of Councillor (1 elected)**
+```
+rpqu
+```
+
+### Beginning and End of Terms
+
+The Chief Electoral Officer further declares that:
+
+- The individual elected begins to hold office from the time they take their oath, which shall be no earlier than 2023-11-14 05:00 am UTC and no later than 2023-11-21 05:00 am UTC, until 2024-02-18 12:00 pm UTC or until resignation or removal from office.
+
+### Challenge of Certification
+
+A challenge of this final certification must be received by the Chief Electoral Officer on or before 2023-11-17, with the signature of at least 10 voters, and clearly stating the grounds of said challenge under the *Vancouver Charter*.
+
 ## Candidates Listing
 
 | Candidate | Status | Notes |
@@ -7,11 +40,11 @@
 
 ## Nomination Results 2023-11-11
 
-| Individual Nominated | Status    | Notes              |
-| ---                  | ---       | ---                |
+| Individual Nominated | Status    | Notes                  |
+| ---                  | ---       | ---                    |
 | cart414414           | Withdrawn | Resignation 2023-11-10 |
-| OhioAtm              | Approved  |       |
-| rpqu | Approved  |                    |
+| OhioAtm              | Approved  |                        |
+| rpqu                 | Approved  |                        |
 
 - A candidate who wishes to withdraw must do so in accordance with section 20 of the Electoral Regulations.
 - A challenge of the nomination results must be made in accordance with sections 21-26 of the Electoral Regulations.
