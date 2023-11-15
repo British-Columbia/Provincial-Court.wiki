@@ -420,7 +420,7 @@
 
 75. At the discretion of the Chief Electoral Officer, a tie may be broken in a manner permitted by this section.
 
-75 (1) Drawing by lot, a random draw which must be recorded and made available to the public for inspection for at least 3 days following the draw.
+75 (1) Drawing by lot, a random draw performed by an electoral officer which must be recorded and made available to the public for inspection for at least 3 days following the draw.
 
 75 (2) Runoff election, where all unsuccessful candidates from the original election may run in a second election.
 
