@@ -414,8 +414,18 @@
 
 73 (1) An individual is deemed to have failed to produce a response if they do not respond within 48 hours of a lawful request under section 71.
 
+### Breaking ties
+
+74. A tie is when two or more candidates have an equal number of votes in any election. 
+
+75. At the discretion of the Chief Electoral Officer, a tie may be broken in a manner permitted by this section.
+
+75 (1) Drawing by lot, a random draw which must be recorded and made available to the public for inspection for at least 3 days following the draw.
+
+75 (2) Runoff election, where all unsuccessful candidates from the original election may run in a second election.
+
 ---
 
-**REVISED AUGUST 13, 2023**
+**REVISED NOVEMBER 15, 2023**
 
 [Back to top](https://github.com/koala4lif/Vancouver-Municipal-Court/wiki/Electoral-Regulations#contents)
