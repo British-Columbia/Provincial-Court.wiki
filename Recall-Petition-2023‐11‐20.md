@@ -14,7 +14,7 @@ Pursuant to part 6, s. 3 of the *Vancouver Charter*, the body of electoral offic
 ---
 
 Accordingly, we are now collecting votes from residents on the following question:
-> **Do you __approve (☑️)__ or do you __not approve (❌)__ of the petition for recall of Councillor JumboBLueLaws11158z?**
+> **Do you __approve (☑️)__ or do you __not approve (❌)__ of the petition for recall of Councillor JumboBlueLaws11158z?**
 
 - Voting closes on 2023-11-22 at 08:00 am UTC 
 
