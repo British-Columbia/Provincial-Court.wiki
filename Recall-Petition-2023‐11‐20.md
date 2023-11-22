@@ -1,3 +1,16 @@
+## Recall Results 2023-11-22
+
+As of 2023-11-22 at 08:00 am UTC, the standing total is as follows:
+
+> **Do you __approve (☑️)__ or do you __not approve (❌)__ of the petition for recall of Councillor JumboBlueLaws11158z?**
+
+| Turnout: | | 69 | 
+| --- | --- |  --- |
+| Approve | ☑️ | 11 |
+| Not approve | ❌| 58 |
+
+The recall petition having not been approved by a sufficient number of residents according to the *Vancouver Charter*, the petition is dismissed.
+
 ## Petition for Recall 2023-11-20
 
 Pursuant to part 6, s. 3 of the *Vancouver Charter*, the body of electoral officers has approved the following petition for recall:
