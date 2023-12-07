@@ -1,3 +1,16 @@
+## Nomination Results 2023-12-07
+
+| Individual Nominated | Status | Notes |
+| --- | --- | --- |
+| YangAndrew | Declined | Excess of 5 offences |
+| Yeo_Treyy  | Approved | |
+| sithmaster921 | Approved | |
+| andy_thecreatoryeye | Approved | |
+| Loveanaboy | Approved | |
+
+- A candidate who wishes to withdraw must do so in accordance with section 20 of the Electoral Regulations.
+- A challenge of the nomination results must be made in accordance with sections 21-26 of the Electoral Regulations.
+
 ## Writ of Election 2023-12-03
 
 In accordance with part 6, section 2 of the *Vancouver Charter*, a general election must be held in December 2023. The Chief Electoral Officer issues this writ of election for the **General Election 2023-12** to be held as follows:
