@@ -52,14 +52,14 @@ Closes 2023-08-20 11:00 pm
 
 | Candidate | Status | Notes |
 | --- | --- | --- |
-| adamratt | Active | |
-| myao2211 | Active | |
-| JumboBlueLaws11158z | Active | |
-| Shibe_R6 | Active | |
-| OreoXapple | Active | |
-| Doulx | Active | |
-| GoProDojoTM | Active | |
-| RealDudeStarTheBest | Active | |
+| adamratt | On ballot| |
+| myao2211 | On ballot| |
+| JumboBlueLaws11158z | On ballot| |
+| Shibe_R6 | On ballot| |
+| OreoXapple | On ballot| |
+| Doulx | On ballot| |
+| GoProDojoTM | On ballot| |
+| RealDudeStarTheBest | On ballot| |
 
 ## Nomination Results 2023-08-15
 
