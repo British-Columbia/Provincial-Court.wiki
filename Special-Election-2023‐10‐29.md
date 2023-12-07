@@ -37,11 +37,11 @@ A challenge of this final certification must be received by the Chief Electoral 
 
 | Candidate | Status | Notes |
 | --- | --- | --- |
-| cart414414           | Active | |
-| OhioAtm              | Active | |
+| cart414414           | On ballot | |
+| OhioAtm              | On ballot| |
 | DroidsGalore         | Disqualified 2023-11-06 | Campaigning outside campaign period |
-| Dakota_303           | Active | |
-| adamratty            | Active | |
+| Dakota_303           | On ballot| |
+| adamratty            | On ballot| |
 
 ## Nomination Results 2023-11-01
 
