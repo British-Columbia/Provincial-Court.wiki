@@ -18,7 +18,7 @@
 | Loveanaboy | Approved | |
 
 - A candidate who wishes to withdraw must do so in accordance with section 20 of the Electoral Regulations.
-- A challenge of a candidate must be filed in this [form](https://trello.com/1/cards/65515eb819216e6a004c8ff1/attachments/6557f3fdf94b71f3c50dfdeb/download/Challenge_of_Candidate_Fillable.pdf)
+- A challenge of a candidate must be filed in this [form](https://trello.com/1/cards/65515eb819216e6a004c8ff1/attachments/6557f3fdf94b71f3c50dfdeb/download/Challenge_of_Candidate_Fillable.pdf).
 
 ## Writ of Election 2023-12-03
 
