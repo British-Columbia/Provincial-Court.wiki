@@ -1,11 +1,20 @@
+## Candidate Listings
+
+| Candidate | Status | Notes
+| --- | --- | --- |
+| Yeo_Treyy  | On Ballot | |
+| sithmaster921 | On Ballot | |
+| andy_thecreatoryeye | On Ballot | |
+| Loveanaboy | On Ballot | |
+
 ## Nomination Results 2023-12-07
 
 | Individual Nominated | Status | Notes |
 | --- | --- | --- |
-| YangAndrew | Declined | Excess of 5 offences |
+| YangAndrew | Declined | Excess of 5 offences ||
 | Yeo_Treyy  | Approved | |
 | sithmaster921 | Approved | |
-| andy_thecreatoryeye | Approved | |
+| andy_thecreatoryeye | Approved ||
 | Loveanaboy | Approved | |
 
 - A candidate who wishes to withdraw must do so in accordance with section 20 of the Electoral Regulations.
