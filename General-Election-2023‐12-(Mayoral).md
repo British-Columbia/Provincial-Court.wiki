@@ -34,7 +34,7 @@ The schedule for the general election is as follows, in Coordinated Universal Ti
 | ---                       | ---                 | ---                 |
 | Nomination period         | 2023-12-03 9:00 pm  | 2023-12-07 9:00 pm  |
 | Campaign period           | 2023-12-08 8:00 am  | 2023-12-14 10:00 pm |
-| Voting period             | 2023-12-10 10:00 pm | 2023-12-15 10:00 pm |
+| Voting period             | 2023-12-10 6:40 pm  | 2023-12-15 8:00 pm  |
 | Certification of results* | 2023-12-15          |                     |
 
 *Results will be certified as soon as possible. The term of the incumbent Mayor does not end until 2023-12-17 at 12:00 pm UTC.
