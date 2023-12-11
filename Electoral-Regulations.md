@@ -424,8 +424,16 @@
 
 75 (2) Runoff election, where all unsuccessful candidates from the original election may run in a second election.
 
+### Democratic participation
+
+76. A candidate must meaningfully participate in democratic forums during the campaign period such that voters are informed of the candidate's platform and that, in particular, that voters are not misinformed of the candidate's platform.
+
+76 (1) A person must not nominate himself or herself to be a candidate if he or she knows or reasonably ought to know that he or she will not be able to or will refuse to fulfil the requirements described in this section.
+
+76 (2) A candidate may be required to demonstrate to an electoral officer that he or she is meaningfully participating in such advertising, campaign communications, debates, or demonstrations as to satisfy the requirements described in this section. 
+
 ---
 
-**REVISED NOVEMBER 15, 2023**
+**REVISED DECEMBER 11, 2023**
 
 [Back to top](https://github.com/koala4lif/Vancouver-Municipal-Court/wiki/Electoral-Regulations#contents)
