@@ -8,8 +8,8 @@
 
 ## Fines
 
-| Individual Fined | Status* | Violation | Issuance Date |
-| --- | --- | --- | --- |
-| | | | |
+| Individual Fined | Type | Status* | Amount | Violation (Act/Regs) | Violation (Section) | Issuance Date | Due Date | Notes |
+| --- | --- |--- | --- | --- | --- | --- | --- | --- |
+| FrOzEn_HAZARD | Administrative Monetary Penalty | Unpaid | $6500.00 | Electoral Regulations | s. 51 | 2023-12-12 | 2023-12-26 | Attempted vote buying |
 
 *Disqualification from public office may apply until fine paid in part or in full.
