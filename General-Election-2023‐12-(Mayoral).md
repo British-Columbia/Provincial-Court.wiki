@@ -1,3 +1,35 @@
+## Voting Results Certified 2023-12-15
+
+The Chief Electoral Officer certifies and returns the voting results of the General Election 2023-12 (Mayoral) as follows:
+
+| Candidate | Votes |
+| --- | --- |
+| sithmaster921 | 76 |
+| Loveanaboy | 11 |
+
+| Turnout: | 107 |
+| --- | --- |
+| Valid votes cast: | 87 |
+| Spoiled ballots: | 20 |
+
+### Candidate Elected
+
+**Office of the Mayor (1 elected)**
+```
+sithmaster921
+```
+
+### Beginning and End of Terms
+
+The Chief Electoral Officer further declares that:
+
+- `sithmaster921` continues to hold office until 2024-02-18 12:00 pm UTC or until resignation or removal from office, provided that they renew their oath no later than 2023-12-17 12:00 pm UTC.
+- The Deputy Mayor cases to hold office at 2023-12-17 12:00 pm UTC unless their appointment is renewed.
+
+### Challenge of Certification
+
+A challenge of this final certification must be filed using the [form](https://trello.com/1/cards/65515eb819216e6a004c8ff1/attachments/6557f33cc6b361de80061d80/download/Challenge_of_Certification_Fillable.pdf) provided and received by the Chief Electoral Officer on or before 2023-12-18.
+
 ## Candidate Listings
 
 | Candidate | Status | Notes
