@@ -4,7 +4,7 @@
 | --- | --- | --- |
 | Yeo_Treyy  | On Ballot | |
 | sithmaster921 | On Ballot | |
-| andy_thecreatoryeye | On Ballot | Notice of contravention issued 12/10/2023 |
+| andy_thecreatoryeye | Withdrawn | Notice of contravention issued 2023-12-10; Withdrawal approved 2023-12-14 |
 | Loveanaboy | On Ballot | |
 
 ## Nomination Results 2023-12-07
