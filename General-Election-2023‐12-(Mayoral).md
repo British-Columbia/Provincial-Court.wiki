@@ -2,7 +2,7 @@
 
 | Candidate | Status | Notes
 | --- | --- | --- |
-| Yeo_Treyy  | Disqualified 2023-12-15 | Notice of contravention issued 2023-12-14 (section 42); Failed to maintain eligibility |
+| Yeo_Treyy  | Disqualified 2023-12-15 | Notice of contravention issued 2023-12-14 (section 42); Failed to maintain eligibility (section 15) |
 | sithmaster921 | On Ballot | Notice of contravention issued 2023-12-14 (section 42) |
 | andy_thecreatoryeye | Withdrawn 2023-12-14 | Notice of contravention issued 2023-12-10 (sections 34.3 and 34.5); Withdrawal approved |
 | Loveanaboy | On Ballot | |
