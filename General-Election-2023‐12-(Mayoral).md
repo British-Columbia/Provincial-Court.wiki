@@ -24,7 +24,7 @@ sithmaster921
 The Chief Electoral Officer further declares that:
 
 - `sithmaster921` continues to hold office until 2024-04-14 12:00 pm UTC or until resignation or removal from office, provided that they renew their oath no later than 2023-12-17 12:00 pm UTC.
-- The Deputy Mayor cases to hold office at 2023-12-17 12:00 pm UTC unless their appointment is renewed.
+- The Deputy Mayor ceases to hold office at 2023-12-17 12:00 pm UTC unless their appointment is renewed.
 
 ### Challenge of Certification
 
