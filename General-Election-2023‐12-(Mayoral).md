@@ -6,11 +6,14 @@ The Chief Electoral Officer certifies and returns the voting results of the Gene
 | --- | --- |
 | sithmaster921 | 76 |
 | Loveanaboy | 11 |
+| ~~andy_thecreatoryeye~~ | ~~14~~ |
+| ~~Yeo_Treyy~~ | ~~3~~ |
 
 | Turnout: | 107 |
 | --- | --- |
 | Valid votes cast: | 87 |
-| Spoiled ballots: | 20 |
+| Spoiled ballots: | 3 |
+| Rejected ballots: | 17 |
 
 ### Candidate Elected
 
