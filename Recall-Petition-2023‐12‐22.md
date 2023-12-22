@@ -16,7 +16,7 @@ The PDF version of this, submitted electronically, can be found [here](https://g
 ---
 
 Accordingly, we are now collecting votes from residents on the following question:
-> **Do you __approve (☑️)__ or do you __not approve (❌)__ of the petition for recall of Councillor JumboBlueLaws11158z?**
+> **Do you __approve (☑️)__ or do you __not approve (❌)__ of the petition for recall of Councillor Shibe_R6?**
 
 - Voting closes on 2023-12-24 at 05:00 am UTC 
 
