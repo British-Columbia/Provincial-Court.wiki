@@ -1,3 +1,16 @@
+## Recall Results 2023-12-24
+
+As of 2023-12-24 at 05:00 am UTC, the standing total is as follows:
+
+> **Do you __approve (☑️)__ or do you __not approve (❌)__ of the petition for recall of Councillor Shibe_R6?**
+
+| Turnout: | | 109 | 
+| --- | --- |  --- |
+| Approve | ☑️ | 10 |
+| Not approve | ❌| 99 |
+
+The recall petition having not been approved by a sufficient number of residents according to the Vancouver Charter, the petition is dismissed.
+
 ## Petition for Recall 2023-12-22
 
 Pursuant to part 6, s. 3 of the *Vancouver Charter*, the body of electoral officers has approved the following petition for recall:
