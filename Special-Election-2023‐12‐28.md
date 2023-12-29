@@ -1,4 +1,4 @@
-## Writ of Election 2023-12-29
+## Writ of Election 2023-12-28
 
 This writ of election is the result of [Recall Petition 2023‐12‐26](https://github.com/koala4lif/Vancouver-Municipal-Court/wiki/Recall-Petition-2023%E2%80%9012%E2%80%9026). In accordance with part 6, section 2 of the *Vancouver Charter*, the Chief Electoral Officer issues this writ of election for a **special election** to be held as follows:
 
