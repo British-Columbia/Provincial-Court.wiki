@@ -1,3 +1,16 @@
+## Recall Results 2023-12-28
+
+As of 2023-12-28 9:00 pm UTC, the standing total is as follows:
+
+> **Do you __approve (☑️)__ or do you __not approve (❌)__ of the petition for recall of Councillor Loveanaboy?**
+
+| Turnout: | | 95 | 
+| --- | --- |  --- |
+| Approve | ☑️ | 86 |
+| Not approve | ❌| 9 |
+
+The recall petition having been approved by a sufficient number of residents according to the *Vancouver Charter*, a recall election is triggered. Details [here]()
+
 ## Petition for Recall 2023-12-26
 
 Pursuant to part 6, s. 3 of the *Vancouver Charter*, the body of electoral officers has approved the following petition for recall:
