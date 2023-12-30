@@ -35,8 +35,8 @@ A challenge of this final certification must be received by the Chief Electoral 
 
 | Candidate | Status | Notes |
 | ---       | ---    | ---   |
-| OhioAtm   | Active |       |
-| rpqu      | Active |       |
+| OhioAtm   | On ballot |       |
+| rpqu      | On ballot |       |
 
 ## Nomination Results 2023-11-11
 
