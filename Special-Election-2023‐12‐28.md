@@ -1,3 +1,27 @@
+## Candidates Listing
+
+| Candidate | Status | Notes |
+| --- | --- | --- |
+| Loveanaboy      | Active | |
+| hxamz_a         | Active | |
+| FoxyTheWereFox  | Active | |
+| Luasplayz       | Active | |
+| b_aconxv        | Active | |
+
+## Nomination Results 2023-12-31
+
+| Individual Nominated | Status    | Notes              |
+| ---                  | ---       | ---                |
+| Loveanaboy           | Automatic | *Vancouver Charter* part 6, s. 3  |
+| hxamz_a              | Approved  |                    |
+| narutoiiia           | Declined  | Invalid proof of age     |
+| FoxyTheWereFox       | Approved  |                    |
+| Luasplayz            | Approved  |                    |
+| b_aconxv             | Approved  |                    |
+
+- A candidate who wishes to withdraw must do so in accordance with section 20 of the Electoral Regulations.
+- A challenge of a candidate must be filed in this [form](https://trello.com/1/cards/65515eb819216e6a004c8ff1/attachments/6557f3fdf94b71f3c50dfdeb/download/Challenge_of_Candidate_Fillable.pdf).
+
 ## Writ of Election 2023-12-28
 
 This writ of election is the result of [Recall Petition 2023‐12‐26](https://github.com/koala4lif/Vancouver-Municipal-Court/wiki/Recall-Petition-2023%E2%80%9012%E2%80%9026). In accordance with part 6, section 2 of the *Vancouver Charter*, the Chief Electoral Officer issues this writ of election for a **special election** to be held as follows:
