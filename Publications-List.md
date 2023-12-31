@@ -13,11 +13,16 @@ Skill-testing questions were introduced in November 2023. As of writing, a candi
 || andy_thecreatoryeye | S |
 || Loveanaboy | S |
 ||||
+| **Special Election 2023‐12‐28** | hxamz_a | NS |
+|| narutoiiia | NS |
+|| FoxyTheWereFox | S |
+|| Luasplayz | NS |
+|| b_aconxv | NS |
 ||||
 
 *Satisfactory/Not Satisfactory
 
-Last updated 2023-12-13
+Last updated 2023-12-31
 
 ## Memorandum 2023‐07‐20
 
