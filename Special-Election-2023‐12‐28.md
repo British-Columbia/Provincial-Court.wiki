@@ -2,11 +2,11 @@
 
 | Candidate | Status | Notes |
 | --- | --- | --- |
-| Loveanaboy      | Active | |
-| hxamz_a         | Active | |
-| FoxyTheWereFox  | Active | |
-| Luasplayz       | Active | |
-| b_aconxv        | Active | |
+| Loveanaboy      | On ballot | |
+| hxamz_a         | On ballot | |
+| FoxyTheWereFox  | On ballot | |
+| Luasplayz       | On ballot | |
+| b_aconxv        | On ballot | |
 
 ## Nomination Results 2023-12-31
 
@@ -36,8 +36,8 @@ The schedule for the special election is as follows, in Coordinated Universal Ti
 | ---                      | ---                 | ---                 |
 | Nomination period        | 2023-12-29 12:10 am | 2023-12-31 3:00 am  |
 | Campaign period          | 2023-12-31 6:00 am  | 2024-01-04 3:00 am  |
-| Voting period            | 2024-01-02 8:00 pm  | 2024-01-05 6:00 am  |
-| Certification of results | 2024-01-05          |                     |
+| Voting period            | 2024-01-02 1:07 am  | 2024-01-04 5:00 am  |
+| Certification of results | 2024-01-04          |                     |
 
 - ### [Nomination Form](https://docs.google.com/forms/d/e/1FAIpQLSeqGegLgww9hFgrflDafFtLcpgK3uvm3XmnmLnFE485fK4R6Q/viewform?usp=sf_link)
   - `Loveanaboy` is automatically nominated and does not need to submit the Nomination Form.
