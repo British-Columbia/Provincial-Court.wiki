@@ -1,3 +1,39 @@
+## Voting Results Certified 2024-01-04
+
+The Chief Electoral Officer certifies and returns the voting results of the Special Election 2023‐11‐09 as follows:
+
+| Candidate           | Votes |
+| ---                 | ---   |
+| FoxyTheWereFox      | 18    |
+| hxamz_a             | 16    |
+| b_aconxv            | 8     |
+| Loveanaboy          | 7     |
+| Luasplayz           | 1     |
+
+| Turnout:            | 53    |
+| ---                 | ---   |
+| Valid votes cast:   | 50    |
+| Spoiled ballots:    | 3     |
+
+### Candidate Elected
+
+**Office of Councillor (1 elected)**
+```
+FoxyTheWereFox
+```
+
+### Beginning and End of Terms
+
+The Chief Electoral Officer further declares that:
+
+- `FoxyTheWereFox` begins to hold office from the time they take their oath, which shall be no earlier than 2024-01-04 05:00 am UTC and no later than 2024-01-11 05:00 am UTC, until 2024-02-18 12:00 pm UTC or until resignation or removal from office.
+- `Loveanaboy` ceases to hold office at 2024-01-04 05:00 am UTC.
+
+### Challenge of Certification
+
+A challenge of this final certification must be filed using the [form](https://trello.com/1/cards/65515eb819216e6a004c8ff1/attachments/6557f33cc6b361de80061d80/download/Challenge_of_Certification_Fillable.pdf) provided and received by the Chief Electoral Officer on or before 2024-01-07.
+
+
 ## Candidates Listing
 
 | Candidate | Status | Notes |
