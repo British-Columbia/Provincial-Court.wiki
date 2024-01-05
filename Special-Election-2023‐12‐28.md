@@ -1,6 +1,6 @@
 ## Voting Results Certified 2024-01-04
 
-The Chief Electoral Officer certifies and returns the voting results of the Special Election 2023‐11‐09 as follows:
+The Chief Electoral Officer certifies and returns the voting results of the Special Election 2023-12-28 as follows:
 
 | Candidate           | Votes |
 | ---                 | ---   |
