@@ -1,1 +1,1 @@
-![Electoral District Map](https://cdn.discordapp.com/attachments/552312451799056404/1199935268279554099/Electoral_Districts.png)
+![Electoral District Map](https://media.discordapp.net/attachments/552312451799056404/1199935268279554099/Electoral_Districts.png?ex=65c459cd&is=65b1e4cd&hm=3b8d4afaa1ac386975c4d177e04c3cf333eeb707f665f48fc96b9cfdb9eb5f4b&=&format=webp&quality=lossless&width=581&height=676)
