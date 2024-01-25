@@ -8,10 +8,12 @@ The Vancouver Municipal Court is responsible for administering elections under t
 
 ## Electoral Officers
 
-- koala4Iife, Chief Electoral Officer 
-- maalachie, District Electoral Officer
-- Mpglasses, Electoral Officer
-- xXKenPlays, Electoral Officer
+- Hon. koala4Iife, Chief Electoral Officer and for West Vancouver—Sea to Sky
+- Hon. maalachie, District Electoral Officer for Stanley Park—Prospect Point
+- Hon. Mpglasses, District Electoral Officer for West End
+- Hon. xXKenPlays, District Electoral Officer for Vancouver—Robson
+- Hon. xXBoomblast339Xx, District Electoral Officer for Vancouver—Beach
+- Hon. iiCryptic_LawMD, District Electoral Officer for Bayshore—Brockton Point
 
 ## General Staff
 
