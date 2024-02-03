@@ -1,6 +1,6 @@
 ## Results of Skill-testing Questions
 
-Skill-testing questions were introduced in November 2023. As of writing, a candidate is only required to complete the required number of skill-testing questions as indicated on nomination forms at the time of nomination; no candidate will be refused a nomination for the sole reason that the skill-testing questions were answered incorrectly. Skill-testing questions were discontinued in February 2024.
+Skill-testing questions were introduced in November 2023. A candidate is only required to complete the required number of skill-testing questions as indicated on nomination forms at the time of nomination; no candidate will be refused a nomination for the sole reason that the skill-testing questions were answered incorrectly. Skill-testing questions were discontinued in February 2024.
 
 | Election | Individual Nominated | Assessment* | 
 | --- | --- | --- |
