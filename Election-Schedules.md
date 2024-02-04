@@ -1,3 +1,1 @@
-![Election Schedule for General Elections 2023 - 2025](https://media.discordapp.net/attachments/938964868734779392/1113024594299867178/image.png?width=992&height=676)
-
-- Note: This schedule is subject to amendments insofar as the *Vancouver Charter* permits.
+![Election Schedule for General Elections 2023 - 2025](https://cdn.discordapp.com/attachments/805556401723146270/1203849213088366602/image.png?ex=65d296f2&is=65c021f2&hm=0d6e6ddd47dcd4049dcb4eff62baffdc890672a29927d018344631e420d312c0&)
