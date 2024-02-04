@@ -1,6 +1,6 @@
 ## Elections Administration
 
-The Chief Electoral Officer is responsible for administering elections under the *Constitution Act*.
+Elections BC is responsible for administering elections under the *Constitution Act*.
 
 ## Electoral Officers
 
