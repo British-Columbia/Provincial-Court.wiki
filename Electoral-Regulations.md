@@ -1,7 +1,3 @@
-<p align="center">
-<img width="150" height="150" src="https://cdn.discordapp.com/attachments/824471788980404234/928871221066600478/images.png">
-</p>
-
 ## Contents
 
 - [Part 1 - Interpretation and Application](https://github.com/koala4lif/Vancouver-Municipal-Court/wiki/Electoral-Regulations#part-1---interpretation-and-application)
@@ -26,14 +22,12 @@
 - "by-election" means an election other than one conducted as part of a general election;
 - "campaign period" means the period between when the election is called and the close of final voting for the election;
 - "candidate" means an individual whose nomination in relation to an election was approved by an electoral officer;
-- "chief electoral officer" means the Chief Judge under pt. 6, s. 1 of the *Vancouver Charter*;
-- "election" means an election of an individual to serve as Mayor or Councillor;
+- "chief electoral officer" means the Chief Judge under the *Constitution Act*;
+- "election" means an election of an individual to serve as Premier or member of Legislative Assembly;
 - "electoral officer" means
-  - the chief electoral officer,
-  - a judge appointed by the chief electoral officer to act as an electoral officer,
-  - an individual appointed by the chief electoral officer and approved by the City Council to act as an electoral officer pursuant to pt. 6, s. 1 of the *Vancouver Charter*, or
-  - an individual appointed by the chief electoral officer for a specific term or for the purpose of administering a single election;
-- "general election" means, collectively, elections called on the same date for all seats on the City Council to elect all members of the City Council;
+  - the chief electoral officer, and
+  - a judge appointed by the chief electoral officer to act as an electoral officer;
+- "general election" means, collectively, elections called on the same date for all seats on the Legislative Assembly to elect all members of Legislative Assembly;
 - "holiday" means a statutory holiday;
 - "independent" means, in relation to an individual, an individual who is not a representative of a candidate;
 - "inducement" includes money, gift, valuable consideration, refreshment, entertainment, office, placement, employment and any other benefit of any kind and, for certainty, does not include merely transporting an individual to or from a voting opportunity;
@@ -45,9 +39,9 @@
 - "nomination period" means the period established by the chief electoral officer during which nominations for an election are accepted;
 - "primary account" means the Roblox account an individual uses the majority of the time;
 - "political party" means an organization that has as a primary purpose the fielding of candidates for any election;
-- "voter" means an individual who meets the qualifications to vote under the pt. 6, s. 2 of the *Vancouver Charter* and this Regulation;
+- "voter" means an individual who meets the qualifications to vote under the *Constitution Act* and this Regulation;
 - "voting" means to cast a ballot;
-- "voting place" means the areas of and in the vicinity of the city courthouse and other places established as a place where voting may occur during voting hours;
+- "voting place" means the areas of and in the vicinity of the law courts and other places established as a place where voting may occur during voting hours;
 - "voting hours" means the hours established by the chief electoral officer during which voting may occur;
 - "writ of election" means, in relation to an election, a written order of the chief electoral officer to conduct an election;
 
@@ -81,7 +75,7 @@
 - to provide guidance and supervision respecting the voting procedures and the conduct of elections and plebiscites;
 - to ensure that all other individuals appointed carry out their duties with fairness and impartiality;
 - to provide information to the public regarding the voting procedures and election proceedings;
-- to ensure that this Regulation, the *Vancouver Charter*, and all relevant laws are enforced.
+- to ensure that this Regulation, the *Constitution Act*, and all relevant laws are enforced.
 
 10. The chief electoral officer has the following powers in addition to all others established by this Regulation or by law:
 - to require electoral officers to follow the directions of the chief electoral officer regarding the performance of their duties and the exercise of their powers;
@@ -93,7 +87,7 @@
 
 ### Who may vote
 
-11. In order to vote in an election for an electoral district, an individual must be a resident in the City of Vancouver.
+11. In order to vote in an election for an electoral district, an individual must be a resident in British Columbia.
 
 ### Individuals disqualified from voting
 
@@ -105,7 +99,7 @@
 
 ### List of voters
 
-14. The list of voters shall be maintained and updated by the administrators for the City of Vancouver. 
+14. The list of voters shall be maintained and updated by the administrators for British Columbia. 
 
 ## Part 4 - Candidates
 
@@ -169,7 +163,7 @@
 - issue an order confirming the individual as a candidate, or 
 - declare that the individual is not a candidate.
 
-26. The decision of the chief electoral officer on a challenge under this part may be appealed to City Council. 
+26. A decision of Elections BC may be appealed to the the chief electoral officer.
 
 ## Part 5 - Voting
 
@@ -206,7 +200,7 @@
 ### Where voting may occur
 
 34 (1) Voting must take place at designated voting places only, which are as follows:
-- City courthouse on the corner of Cardero St. and Pendrell St.;
+- The law courts on the corner of Cardero St. and Pendrell St.;
 - Special Voting Opportunity venues as the chief electoral officer may designate from time to time; and
 - Other voting places as the chief electoral officer may designate from time to time.
 
@@ -228,7 +222,7 @@
 
 ### Alternative voting options
 
-35. All ballots must be cast in-game unless directed otherwise by the chief electoral officer or an administrator for the City of Vancouver in exigent circumstances.
+35. All ballots must be cast in-game unless directed otherwise by the chief electoral officer or an administrator for British Columbia in exigent circumstances.
 
 ### Voting screens
 
@@ -249,13 +243,13 @@
 - if joined by at least 10 other voters, and
 - within 3 days of the certification.
 
-40. A challenge may only be made on the basis that the election was conducted in violation of the *Vancouver Charter*, relevant law, or the right to a free and fair election.
+40. A challenge may only be made on the basis that the election was conducted in violation of the *Constitution Act*, relevant law, or the right to a free and fair election.
 
 41. On the hearing of a challenge, the chief electoral officer, together with at least one other electoral officer, 
 - may
   - issue an order confirming the certification, 
   - declare the election valid, and 
-  - notify the individual challenging the election of his or her right to appeal to City Council;
+  - notify the individual challenging the election of his or her right to appeal to the chief electoral officer;
 - or
   - declare that the certification is invalid; and
     - order a recount,
@@ -316,12 +310,12 @@
 - imposition of limitations on the individual or candidate for the current election
 - disqualification of the candidate in violation from candidacy in the current election,
 - disqualification of the individual in violation from candidacy in future elections, 
-- application to City Council or a Court of competent jurisdiction to impose monetary penalties to the individual in violation, and
+- application to Legislative Assembly or a Court of competent jurisdiction to impose monetary penalties to the individual in violation, and
 - referral of the offence to the Attorney General for criminal prosecution.
 
-50 (1) Any appeals arising out of the decision or adjudication of an electoral officer may be directed to the chief electoral officer or, for final appeal, to City Council.
+50 (1) Any appeals arising out of the decision or adjudication of an electoral officer may be directed to the chief electoral officer.
 
-50 (2) The chief electoral officer and City Council may further specify the manner and form in which an appeal described in subsection (1) must be brought, through regulation; and the appellant would be required to comply with said regulations.
+50 (2) The chief electoral officer may further specify the manner and form in which an appeal described in subsection (1) must be brought, through regulation; and the appellant would be required to comply with said regulations.
 
 ### Vote buying
 
@@ -372,7 +366,7 @@
 61. An individual must not
 - purport to be an electoral officer if the individual is not an election officer;
 - accept appointment or act as an electoral officer when not qualified;
-- impede or obstruct an electoral officer or other individual in performing duties and exercising powers under these Regulations, the *Vancouver Charter*, or other electoral laws.
+- impede or obstruct an electoral officer or other individual in performing duties and exercising powers under these Regulations, the *Constitution Act*, or other electoral laws.
 
 ### False or misleading information
 
@@ -410,7 +404,7 @@
 
 71. Upon the request of an electoral officer, an individual who has nominated themselves to be a candidate, is a candidate, or is staff for a candidate must demonstrate to the electoral officer that they are using their primary account.
 
-72. Where an electoral officer has made a lawful request under section 71, received an adequate response, but is still not satisfied that an individual is in fact using their primary account, he or she may request advice from City Council or a third-party investigator.
+72. Where an electoral officer has made a lawful request under section 71, received an adequate response, but is still not satisfied that an individual is in fact using their primary account, he or she may request advice from the Legislative Assembly or a third-party investigator.
 
 73. If an individual, upon being served a lawful request under section 71 by an electoral officer, fails to respond or refuses to demonstrate what is described in section 71, that individual forfeits being a nominee to be a candidate, a candidate, or staff for a candidate, as the case might be.
 
@@ -434,124 +428,8 @@
 
 76 (2) A candidate may be required to demonstrate to an electoral officer that he or she is meaningfully participating in such advertising, campaign communications, debates, or demonstrations as to satisfy the requirements described in this section. 
 
-## Appendix 1 - Excerpts from the *Vancouver Charter*
-
-### Court Administered Elections
-
-**Establishment and Composition (pt. 6, s. 1, para. 1)**
-
-The Chief Judge shall be responsible for the administration and regulation of all elections, petitions, and referendums within the municipality. The Chief Judge shall maintain a body of electoral officers, and such body shall consist of at least three (3) electoral officers with the Chief Judge being considered an electoral officer. All regulations enacted by the body of electoral officers shall be in compliance with this Charter and relevant law. The body of electoral officers shall be chaired by the Chief Judge. No elected public official shall serve as an electoral officer. The Chief Judge shall be able to appoint any sitting judge as an electoral officer without restriction. The Chief Judge may appoint individuals that are not sitting judges provided that a simple majority of the Council present concur. If the Chief Judge deems necessary, they may apply in writing to adjust the minimum number of electoral officers, specifying the desired number of electoral officers and which election the desired modification is effective for, at least 7 days prior to the beginning of said election. A simple-majority of the Council present must concur to approve of such modification. Consent by Council to modify the minimum number of electoral officers is effective only for the immediate election period unless otherwise specified.
-
-**Internal Operations (pt. 6, s. 1, para. 2)**
-
-The Chief Judge shall lead the body of electoral officers through votes and decision-making. The Chief Judge shall have the authority to determine the internal operations within said body. Any binding decision or regulation created by the body shall be enacted provided that a simple majority of the body concurs. The Chief Judge shall only cast a vote in the case of a tie-break. All electoral members shall be subject to a motion of no confidence. Should the Chief Judge be unable to perform their duties as Chief Judge, the acting Chief Judge shall act in the same capacity as the Chief Judge in the scope of electoral management.
-
-### Election Procedures
-
-**Election Eligibility (pt. 6, s. 2, para. 1)**
-
-All residents of the municipality shall be eligible to vote and submit their candidacy in any city-wide election, provided they  are not convicted of a crime, disqualified from public office by a judge, or disqualified by the body of electoral officers for a violation of electoral rules. Candidate eligibility and disqualification may be regulated by electoral rules or legislation. 
-
-**Election Procedure (pt. 6, s. 2, para. 2)**
-
-In all city-wide elections, the body of electoral officers shall allow twenty-four (24) hours for candidate declarations, forty-eight (48) hours for campaigning, and forty-eight (48) hours for voting. Prior to the election, the body of electoral officers shall publicise the election schedule, electoral regulations, and voting system in effect. All voting shall be conducted through an in-game system within the city’s jurisdiction and under the oversight of city administration. Voting secrecy shall be preserved for all citywide elections. Should the vote be tied after any election, the body of electoral officers shall initiate a runoff election in which the candidates tied are on the ballot. The voting period shall last forty-eight (48) hours and follow the same procedures listed in this Charter. All election results shall be certified by the body of electoral officers with a simple majority concurrence before becoming binding. Certified election results shall be immediately released to the public.
-
-**Special Elections (pt. 6, s. 2, para. 3)**
-
-A writ of election from the body of electoral officers Chairperson shall initiate any election not considered a general election. The writ shall consist of the public office up for election, the number of seats to be filled, and the deadline for completing the election.
-
-**General Elections (pt. 6, s. 2, para. 4)** 
-
-A mayoral election or a city council election in which all councillors are up for election shall be considered a general election. The twelve (12) day general election period for a mayoral election shall commence at noon UTC on the first Wednesday of April, August, and December and conclude on the second Sunday after the first Wednesday of that same month. The twelve (12) day general election period for a city council election shall commence at noon UTC on the first Wednesday of February, June, and October and conclude on the second Sunday after the first Wednesday of that same month.
-
-**General Election Schedule (pt. 6, s. 2, para. 5)**
-
-During the twelve (12) day general election period, the schedule shall run by the following. The declaration period shall begin at noon UTC on the first Wednesday of the election period and conclude at noon UTC on the first Sunday of that same period. The campaigning period shall begin at noon UTC on the first Sunday of the election period and conclude at noon UTC on the second Thursday of that same period. The voting period shall begin at noon UTC on the second Thursday of the election period and conclude at noon UTC on the second Sunday of the election period. The election results shall be published at noon UTC on the second Sunday of the election period. The term of the incumbent public officials who hold the position in which the general election is for shall end on the second Sunday of the election period. The term of the newly elected public officials in the general election shall begin on the second Sunday of the election period. 
-
-**Alteration of Current Term End Dates (pt. 6, s. 2, para. 6)**
-
-The terms of the incumbent Mayor, Deputy Mayor, and Councillors shall be altered to accommodate the election schedule. The term of all councillors holding office before the February Two thousand twenty-three (2023) general election shall end at noon UTC on February Twelfth, Two thousand twenty-three (February 12th, 2023). The term of the Mayor and Deputy Mayor holding office before the April Two thousand twenty-three (2023) general election shall end at noon UTC on April Sixteenth, Two thousand twenty-three (April 16th, 2023). 
-
-### Recall Procedures
-
-**Petition Eligibility (pt. 6, s. 3, para. 1)**
-
-All residents of the municipality shall be eligible to submit and vote on petitions for the recall of any publicly elected official who is subject to recall, subject to the Vancouver Charter and provided they are not convicted of a crime, disqualified from public office by a judge, or disqualified by the body of electoral officers for a violation of electoral rules.
-
-**Petition Requirements (pt. 6, s. 3, para. 2)**
-
-An eligible elector may submit to the body of electoral officers a petition for recall of any Councillor or Mayor, provided that:
-- the grounds for recall relate to
- - misconduct,
- - failure in the execution of his or her office,
- - conduct incompatible with the due execution of his or her office, or
- - loss of confidence of the city’s residents;
-- the official sought to be recalled has been in office for at least ten (10) days;
-- the petition for recall explains in particular its reasons for seeking recall; and
-- the petition appears genuine.
-
-**Review of Petition (pt. 6, s. 3, para. 3)**
-
-The body of electoral officers, upon receiving a petition for recall, must
-- approve it if it complies with the Vancouver Charter, or
-- deny it if it does not comply with the Vancouver Charter and notify the petitioner of the particular reasons for the denial.
-
-**Recall Procedure (pt. 6, s. 3, para. 4)**
-
-The body of electoral officers must, within five (5) days of approving a petition for recall, publicise the petition for recall and begin collecting votes of “approve” and “not approve” as to the question “Do you approve or do you not approve of the petition for recall of Councillor/Mayor (name)?” from the residents of the city over a period of forty-eight (48) hours. If more residents vote “approve”, a recall election is triggered, and the election procedures of the Vancouver Charter apply to such an election as if it were a special election. If the required threshold of votes is not met, the petition shall be dismissed by the body of electoral officers.
-
-**Recall Election (pt. 6, s. 3, para. 5)**
-
-The election procedure referred to in the Vancouver Charter applies to recall elections, except that the official being recalled will not be required to nominate themselves for candidacy; he or she must be included on the ballot automatically.
-
-### Referendum Procedures
-
-**Referendum Eligibility (pt. 6, s. 4, para. 1)**
-
-All residents of the municipality shall be eligible to submit and vote on referendums, provided they are not convicted of a crime, disqualified from public office by a judge, or disqualified by the body of electoral officers for a violation of electoral rules.
-
-**Referendum Eligibility (pt. 6, s. 4, para. 2)**
-
-An eligible elector may submit to the body of electoral officers a referendum, provided that:
-- the referendum is supported by at least one Councillor,
-- the referendum relates to a matter of public interest, and
-- the referendum complies with the form in which the body of electoral officers requires referendums to be submitted.
-
-**Review of Referendums (pt. 6, s. 4, para. 3)**
-
-The body of electoral officers, upon receiving a referendum, must
-- approve it if it complies with the Vancouver Charter, or
-- deny it if it does not comply with the Vancouver Charter and notify the petitioner of the particular reasons for the denial.
-
-**Referendums Procedure (pt. 6, s. 4, para. 4)**
-
-The body of electoral officers must, within five (5) days of approving a referendum, publicise the referendum and begin collecting votes of “approve” and “not approve” as to the question “Do you approve or do you not approve of the referendum to (short description)?” from the residents of the city over a period of 48 hours. The body of electoral officers must, immediately after the conclusion of the voting period:
-- if over 50% of the votes cast were “approve”,
- - declare that the referendum is approved, 
- - declare that the referendum has become law, and
- - publish the referendum as if it were law on the appropriate site for city documentation; or
-- otherwise, dismiss the referendum.
-
-### Security and Anonymity 
-
-**For Greater Certainty (pt. 6, s. 5, para. 1)**
-
-For greater certainty, to provide for security and anonymity of voting, voting in all elections, petitions, and referendums, including obtaining signatures and such, shall only occur in-game in a manner sanctioned by the developers unless otherwise provided in writing by a developer by reason that in-game voting is impracticable, in which case the body of electoral officers may:
-delay voting by up to 10 days if doing so would allow for voting to occur in-game; or
-hold voting by other means, including digital and virtual means.
-
-### Adjudication and Appeal
-
-**Challenging the body of electoral officers (pt. 6, s. 6, para. 1)**
-
-Any certification of election must only be challenged at first instance through an application to the body of electoral officers. Should there be less than three (3) electoral officers at the time of the application, the application shall immediately be expedited to the Council appeal procedure. The application must be filed within three (3) days of the certification, be joined on by at least ten (10) electors, and be filed on the basis that the election procedures were done in violation of the Vancouver Charter, relevant law, or the right to a free and fair election. After the application is heard, the body of electoral officers shall adjudicate the application and then further declare the election as valid, alter the results of the election, or overturn the results of the election and require the election to be held again. The body of electoral officers may overturn an election only if the wrongdoing affected which candidates were elected to office.
-
-**Appealing Electoral Officer Adjudication (pt. 6, s. 6, para. 2)**
-
-Any adjudication of the body of electoral officers, including an adjudication on a challenge to election certification, may be appealed to the Council by filing an application for electoral review to the Council. Any electoral regulation or other decision of the body of electoral officers may be challenged in the same manner. Upon hearing an appeal under this section, Council shall adjudicate the appeal and then further declare the election as valid, alter the results of the election, or overturn the results of the election and require the election to be held again. provided that a supermajority of Council present concur. The Council may overturn an election only if the wrongdoing affected which candidates were elected to office.
-
 ---
 
-**REVISED DECEMBER 19, 2023**
+**REVISED FEBRUARY 4, 2024**
 
 [Back to top](https://github.com/koala4lif/Vancouver-Municipal-Court/wiki/Electoral-Regulations#contents)
