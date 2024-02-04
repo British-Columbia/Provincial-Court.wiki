@@ -1,3 +1,7 @@
+<p align="center">
+<img width="212" height="156" src="https://cdn.discordapp.com/attachments/805556401723146270/1203840704259031110/ebc.png?ex=65d28f06&is=65c01a06&hm=ce97eada5da70fd4f3c04861a263a86ea2891a578b1034e63a548f52897e4d50&">
+</p>
+
 ## Elections Administration
 
 Elections BC is responsible for administering elections under the *Constitution Act*.
