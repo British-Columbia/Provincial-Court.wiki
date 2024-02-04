@@ -428,6 +428,11 @@
 
 76 (2) A candidate may be required to demonstrate to an electoral officer that he or she is meaningfully participating in such advertising, campaign communications, debates, or demonstrations as to satisfy the requirements described in this section. 
 
+### Scheduling conflicts
+
+78. Where there is a scheduling conflict, the schedule must be devised in a way that is preferential towards sections 178 and 179 of the *Constitution Act*.
+
+
 ---
 
 **REVISED FEBRUARY 4, 2024**
