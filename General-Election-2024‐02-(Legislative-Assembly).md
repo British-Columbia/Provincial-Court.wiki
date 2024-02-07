@@ -42,6 +42,8 @@
 | vd207 | Approved | |
 | hxamz_a | Approved | |
 
+- A challenge of a candidate must be filed in this [form](https://trello.com/1/cards/65515eb819216e6a004c8ff1/attachments/6557f3fdf94b71f3c50dfdeb/download/Challenge_of_Candidate_Fillable.pdf)
+
 ## Writ of Election 2024-02-03
 
 This writ of election is issued in accordance with section 149 of the *Constitution Act* and part 6, section 2 of the *Vancouver Charter*.
