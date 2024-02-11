@@ -41,9 +41,8 @@ The Chief Electoral Officer certifies and returns the voting results of the Edit
 
 ### Beginning and End of Terms
 
-The Chief Electoral Officer further declares that:
-
-- w
+- The first Legislative Assembly is authorized to conduct business on 2024-02-11.
+- The first Legislative Assembly will dissolve on 2024-06-05.
 
 ### Challenge of Certification
 
