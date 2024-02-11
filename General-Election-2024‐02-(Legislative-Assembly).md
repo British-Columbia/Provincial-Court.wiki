@@ -1,6 +1,6 @@
 ## Voting Results Certified 2024-02-11
 
-The Chief Electoral Officer certifies and returns the voting results of the General Election 2023-12 (Mayoral) as follows:
+The Chief Electoral Officer certifies and returns the voting results of the Editing General Election 2024‐02 (Legislative Assembly) as follows:
 
 | Candidate | Votes |
 | --- | --- |
@@ -43,8 +43,7 @@ The Chief Electoral Officer certifies and returns the voting results of the Gene
 
 The Chief Electoral Officer further declares that:
 
-- `sithmaster921` continues to hold office until 2024-04-14 12:00 pm UTC or until resignation or removal from office, provided that they renew their oath no later than 2023-12-17 12:00 pm UTC.
-- The Deputy Mayor ceases to hold office at 2023-12-17 12:00 pm UTC unless their appointment is renewed.
+- w
 
 ### Challenge of Certification
 
