@@ -1,6 +1,6 @@
 ## Voting Results Certified 2024-02-11
 
-The Chief Electoral Officer certifies and returns the voting results of the Editing General Election 2024‐02 (Legislative Assembly) as follows:
+The Chief Electoral Officer certifies and returns the voting results of the General Election 2024‐02 (Legislative Assembly) as follows:
 
 | Candidate | Votes |
 | --- | --- |
