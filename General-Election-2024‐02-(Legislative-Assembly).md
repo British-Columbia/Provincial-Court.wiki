@@ -1,4 +1,4 @@
-## Voting Results Certified 2023-12-15
+## Voting Results Certified 2024-02-11
 
 The Chief Electoral Officer certifies and returns the voting results of the General Election 2023-12 (Mayoral) as follows:
 
