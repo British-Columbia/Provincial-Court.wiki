@@ -1,3 +1,55 @@
+## Voting Results Certified 2023-12-15
+
+The Chief Electoral Officer certifies and returns the voting results of the General Election 2023-12 (Mayoral) as follows:
+
+| Candidate | Votes |
+| --- | --- |
+| rpqu | 53 |
+| vd207 | 51 |
+| S3aWo1fz | 47 |
+| Shibe_R6 | 46 |
+| FoxyTheWereFox | 45 |
+| hxamz_a | 45 | 
+| Vinnyvxx | 44 | 
+| Dakota_303 | 32 |
+| Amer1canValor | 15 |
+| myao2211 | 11 | 
+| JumboBlueLaws11158z | 11 |
+| Loveanaboy | 9 |
+| iTeslaL | 6 | 
+| 1Llorens | 2 | 
+| Natez200 | 2 | 
+| MarkSPatel | 1 |
+
+| Turnout: | 92 |
+| --- | --- |
+| Valid votes cast: | 421 |
+| Spoiled ballots: | 1 |
+| Rejected ballots: | 0 |
+
+### Candidate Elected
+
+**Member of Legislative Assembly (6 elected)**
+| Candidate Elected | Electoral District |
+| --- | --- |
+| rpqu | Vancouver—Robson |
+| vd207 | West Vancouver—Sea to Sky |
+| S3aWo1fz | Vancouver—Beach |
+| Shibe_R6 | Bayshore—Brockton Point |
+| FoxyTheWereFox | West End |
+| hxamz_a | Stanley Park—Prospect Point | 
+
+### Beginning and End of Terms
+
+The Chief Electoral Officer further declares that:
+
+- `sithmaster921` continues to hold office until 2024-04-14 12:00 pm UTC or until resignation or removal from office, provided that they renew their oath no later than 2023-12-17 12:00 pm UTC.
+- The Deputy Mayor ceases to hold office at 2023-12-17 12:00 pm UTC unless their appointment is renewed.
+
+### Challenge of Certification
+
+A challenge of this final certification must be filed using the [form](https://trello.com/1/cards/65515eb819216e6a004c8ff1/attachments/6557f33cc6b361de80061d80/download/Challenge_of_Certification_Fillable.pdf) provided and received by the Chief Electoral Officer on or before 2024-02-14.
+
 ## Candidates Listing
 
 | Candidate | Status | Notes |
