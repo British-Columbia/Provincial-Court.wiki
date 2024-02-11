@@ -27,7 +27,7 @@ The Chief Electoral Officer certifies and returns the voting results of the Edit
 | Spoiled ballots: | 1 |
 | Rejected ballots: | 0 |
 
-### Candidate Elected
+### Candidates Elected
 
 **Member of Legislative Assembly (6 elected)**
 | Candidate Elected | Electoral District |
