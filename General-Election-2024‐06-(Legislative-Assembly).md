@@ -17,7 +17,7 @@
 | MatteuTheFrog       | Disqualified 2024-06-05 | x2 Notices of Contraventions Issued 2024-06-04 (section 47); x1 Notice of Contravention Issued 2024-06-05 (Section 47) |
 | 16258001            | On Ballot               |     |
 
-## Nomination Results 2024-02-07
+## Nomination Results 2024-06-05
 
 | Individual Nominated | Status | Notes |
 | ---                 | ---      | --- |
@@ -51,8 +51,8 @@ This writ of election is issued in accordance with section 149 of the *Constitut
 | Item                     | Start Time          | End Time            |
 | ---                      | ---                 | ---                 |
 | Nomination period        | 2024-06-03 4:00 am  | 2024-06-05 5:00 am  |
-| Campaign period          | 2024-06-05 5:00 am  | 2024-06-07 6:00 am  |
-| Voting period            | 2024-06-07 6:00 am  | 2024-06-09 7:00 am  |
+| Campaign period          | 2024-06-05 7:00 am  | 2024-06-07 8:00 am  |
+| Voting period            | 2024-06-07 8:00 am  | 2024-06-09 9:00 am  |
 | Certification of results | 2024-06-09          |                     |
 
 - ### [Nomination Form](https://forms.gle/nXjyudKjw35tU6aE7)
