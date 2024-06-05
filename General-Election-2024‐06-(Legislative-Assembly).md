@@ -1,3 +1,43 @@
+## Candidates Listing
+
+| Candidate | Status | Notes |
+| --- | --- | --- |
+| Vinnyvxx            | On Ballot               |     |
+| FoxyTheWereFox      | On Ballot               |     |
+| Debatinglyness      | On Ballot               |     |
+| Shibe_R6            | On Ballot               |     |
+| S3aWo1fz            | On Ballot               |     |
+| hxamz_a             | On Ballot               |     |
+| vd207               | On Ballot               |     |
+| adamratty           | On Ballot               |     |
+| Dakota_303          | On Ballot               |     |
+| Littlemisscheaky12  | On Ballot               |     |
+| myao2211            | On Ballot               |     |
+| RealDudeStarTheBest | On Ballot               |     |
+| MatteuTheFrog       | Disqualified 2024-06-05 | x2 Notices of Contraventions Issued 2024-06-04 (section 47); x1 Notice of Contravention Issued 2024-06-05 (Section 47) |
+| 16258001            | On Ballot               |     |
+
+## Nomination Results 2024-02-07
+
+| Individual Nominated | Status | Notes |
+| ---                 | ---      | --- |
+| Vinnyvxx            | Approved |     |
+| FoxyTheWereFox      | Approved |     |
+| Debatinglyness      | Approved |     |
+| Shibe_R6            | Approved |     |
+| S3aWo1fz            | Approved |     |
+| hxamz_a             | Approved |     |
+| vd207               | Approved |     |
+| adamratty           | Approved |     |
+| Dakota_303          | Approved |     |
+| Littlemisscheaky12  | Approved |     |
+| myao2211            | Approved |     |
+| RealDudeStarTheBest | Approved |     |
+| MatteuTheFrog       | Approved |     |
+| 16258001            | Approved |     |
+
+- A challenge of a candidate must be filed in this [form](https://trello.com/1/cards/65515eb819216e6a004c8ff1/attachments/6557f3fdf94b71f3c50dfdeb/download/Challenge_of_Candidate_Fillable.pdf)
+
 ## Writ of Election 2024-06-03
 
 This writ of election is issued in accordance with section 149 of the *Constitution Act*
