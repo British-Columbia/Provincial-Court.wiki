@@ -4,7 +4,7 @@
 | --- | --- | --- |
 | Vinnyvxx            | On Ballot               |     |
 | FoxyTheWereFox      | On Ballot               |     |
-| Debatinglyness      | On Ballot               |     |
+| Debatinglyness      | On Ballot               | x1 Notice of Contravention Issued 2024-06-06 (s. 47) |
 | Shibe_R6            | On Ballot               |     |
 | S3aWo1fz            | On Ballot               |     |
 | hxamz_a             | On Ballot               |     |
@@ -14,7 +14,7 @@
 | Littlemisscheaky12  | On Ballot               |     |
 | myao2211            | On Ballot               |     |
 | RealDudeStarTheBest | On Ballot               |     |
-| MatteuTheFrog       | Disqualified 2024-06-05 | x2 Notices of Contraventions Issued 2024-06-04 (section 47); x1 Notice of Contravention Issued 2024-06-05 (Section 47) |
+| MatteuTheFrog       | Disqualified 2024-06-05 | x2 Notices of Contravention Issued 2024-06-04 (s. 47); x1 Notice of Contravention Issued 2024-06-05 (s. 47) |
 | 16258001            | On Ballot               |     |
 
 ## Nomination Results 2024-06-05
