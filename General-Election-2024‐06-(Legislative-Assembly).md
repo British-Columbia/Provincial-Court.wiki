@@ -4,7 +4,7 @@
 | --- | --- | --- |
 | Vinnyvxx            | On Ballot               |     |
 | FoxyTheWereFox      | On Ballot               |     |
-| Debatinglyness      | On Ballot               | x1 Notice of Contravention Issued 2024-06-06 (s. 47) |
+| Debatinglyness      | On Ballot               | x1 Notice of Contravention Issued 2024-06-06 (s. 47); x1 Notice of Contravention Issued 2024-06-07 (s. 47) |
 | Shibe_R6            | On Ballot               |     |
 | S3aWo1fz            | On Ballot               |     |
 | hxamz_a             | On Ballot               |     |
