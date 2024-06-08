@@ -13,9 +13,9 @@
 | Dakota_303          | On Ballot               |     |
 | Littlemisscheaky12  | On Ballot               |     |
 | myao2211            | On Ballot               |     |
-| RealDudeStarTheBest | On Ballot               |     |
+| RealDudeStarTheBest | Disqualified 2024-06-08 | s. 76 Violation |
 | MatteuTheFrog       | Disqualified 2024-06-05 | x2 Notices of Contravention Issued 2024-06-04 (s. 47); x1 Notice of Contravention Issued 2024-06-05 (s. 47) |
-| 16258001            | On Ballot               |     |
+| 16258001            | Disqualified 2024-06-08 | s. 76 Violation |
 
 ## Nomination Results 2024-06-05
 
