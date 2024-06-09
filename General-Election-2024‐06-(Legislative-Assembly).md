@@ -1,3 +1,51 @@
+## Voting Results Certified 2024-06-09
+
+The Chief Electoral Officer certifies and returns the voting results of the General Election 2024‐06 (Legislative Assembly) as follows:
+
+| Candidate               | Votes |
+| ---                     | ---   |
+| vd207                   | 34    |
+| Shibe_R6                | 28    |
+| FoxyTheWereFox          | 26    |
+| S3aWo1fz                | 26    |
+| hxamz_a                 | 25    |
+| Dakota_303              | 20    | 
+| Vinnyvxx                | 17    | 
+| Debatinglyness          | 11    |
+| ~~16258001~~            | ~~9~~ |
+| myao2211                | 3     |
+| Littlemisscheaky12      | 2     |
+| ~~RealDudeStarTheBest~~ | ~~2~~ |
+| adamratty               | 1     | 
+
+| Turnout:          | 48  |
+| ---               | --- |
+| Valid votes cast: | 193 |
+| Spoiled ballots:  | 1   |
+| Rejected ballots: | 11  |
+
+### Candidates Elected
+
+**Member of Legislative Assembly (6 elected)**
+| Candidate Elected |
+| ---               |
+| vd207             | 
+| Shibe_R6          | 
+| FoxyTheWereFox    | 
+| S3aWo1fz          | 
+| hxamz_a           | 
+| Dakota_303        |
+
+### Beginning and End of Terms
+
+- The first Legislative Assembly is authorized to conduct business on 2024-06-09.
+- The first Legislative Assembly will dissolve on 2024-10-02.
+
+### Challenge of Certification
+
+A challenge of this final certification must be filed using the [form](https://trello.com/1/cards/65515eb819216e6a004c8ff1/attachments/6557f33cc6b361de80061d80/download/Challenge_of_Certification_Fillable.pdf) provided and received by the Chief Electoral Officer on or before 2024-06-12.
+
+
 ## Candidates Listing
 
 | Candidate | Status | Notes |
