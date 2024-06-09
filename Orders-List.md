@@ -34,3 +34,5 @@ Publications, announcements, and documentation of an election are to be preserve
 | [Special Election 2023-11-09](https://github.com/koala4lif/Vancouver-Municipal-Court/wiki/Special-Election-2023%E2%80%9011%E2%80%9009) | 2023-11-17 | 2023-11-18 |
 | [General Election 2023‐12 (Mayoral)](https://github.com/koala4lif/Vancouver-Municipal-Court/wiki/General-Election-2023%E2%80%9012-(Mayoral)) | 2023-12-18 | 2023-12-19 |
 | [Special Election 2023‐12-28](https://github.com/koala4lif/Vancouver-Municipal-Court/wiki/Special-Election-2023%E2%80%9012%E2%80%9028) | 2024-01-07 |  2024-01-08 |
+| [General Election 2024-02 (Legislative Assembly)](https://github.com/koala4lif/Provincial-Court-of-British-Columbia/wiki/General-Election-2024%E2%80%9002-(Legislative-Assembly)) | 2024-02-14 | 2024-02-15 |
+| [General Election 2024-06  (Legislative Assembly)](https://github.com/koala4lif/Provincial-Court-of-British-Columbia/wiki/General-Election-2024%E2%80%9006-(Legislative-Assembly)) | 2024-02-12 | 2024-02-13 |
