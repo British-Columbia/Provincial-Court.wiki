@@ -8,11 +8,11 @@ Elections BC is responsible for administering elections under the *Constitution 
 
 ## Electoral Officers
 
-- Hon. koala4Iife, Chief Electoral Officer and for West Vancouver—Sea to Sky
-- Hon. maalachie, District Electoral Officer for Stanley Park—Prospect Point
-- Hon. Mpglasses, District Electoral Officer for West End
-- Hon. xXKenPlays, District Electoral Officer for Vancouver—Robson & Bayshore-Brockton Point
-- Hon. xXBoomblast339Xx, District Electoral Officer for Vancouver—Beach
+- Hon. koala4Iife, Chief Electoral Officer
+- Hon. maalachie, District Electoral Officer 
+- Hon. Mpglasses, District Electoral Officer
+- Hon. xXKenPlays, District Electoral Officer 
+- Hon. xXBoomblast339Xx, District Electoral Officer
 
 ## General Staff
 - N/A
