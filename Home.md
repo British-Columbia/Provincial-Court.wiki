@@ -1,5 +1,5 @@
 <p align="center">
-<img width="150" height="156" src="https://i.imgur.com/ESC5L4e.png">
+<img width="300" height="300" src="https://github.com/koala4lif/Provincial-Court-of-British-Columbia/assets/69782050/20a55f3f-d70a-432c-b885-b7a08b0869c7">
 </p>
 
 ## Elections Administration
