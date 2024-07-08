@@ -1,3 +1,18 @@
+## Recall Results 2024-07-08
+
+As of 2024-07-08 at 17:53 UTC, the standing total is as follows:
+
+> **Do you __approve (☑️)__ or do you __not approve (❌)__ of the petition for recall of hxamz_a, MLA?**
+
+| Turnout: | | 73 | 
+| --- | --- |  --- |
+| Approve | ☑️ | 22 |
+| Not approve | ❌| 51 |
+
+The recall petition having not been approved by a sufficient number of residents according to the *Constitution Act*, the petition is dismissed.
+
+- Note: Although polls closed around 1 hour earlier than originally scheduled, the difference in the number of votes is not 10% or less of the total number of votes cast. The referendum does not need to be held again and no automatic recount is necessary.
+
 ## Petition for Recall 2024-07-06
 
 Pursuant to s. 154 of the *Constitution Act*, the Chief Electoral Officer has approved the following petition for recall:
