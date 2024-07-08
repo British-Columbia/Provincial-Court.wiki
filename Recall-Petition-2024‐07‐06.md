@@ -11,7 +11,7 @@ As of 2024-07-08 at 17:53 UTC, the standing total is as follows:
 
 The recall petition having not been approved by a sufficient number of residents according to the *Constitution Act*, the petition is dismissed.
 
-- Note: Although polls closed around 1 hour earlier than originally scheduled, the difference in the number of votes is not 10% or less of the total number of votes cast. The referendum does not need to be held again and no automatic recount is necessary.
+- Note: Although polls closed around 1 hour earlier than originally scheduled, the difference in the number of votes is not 10% or less of the total number of votes cast. Voting does not need to be held again and no automatic recount is necessary.
 
 ## Petition for Recall 2024-07-06
 
