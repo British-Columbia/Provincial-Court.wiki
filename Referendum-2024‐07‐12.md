@@ -5,7 +5,13 @@ Pursuant to s. 207 of the *Constitution Act*, the following constitutional amend
 
 ### Question 1
 
-Are you in favour of the passing of the [*Constitution (Amendment) Act*](https://github.com/British-Columbia/Legislative-Assembly/blob/main/2nd%20Parliament/Bills/No.%205%20-%20Constitution%20(Amendment)%20Act.md) to make the following amendments to the Constitution?
+Are you in favour of the passing of the [*Constitution (Amendment) Act*](https://github.com/British-Columbia/Legislative-Assembly/blob/main/2nd%20Parliament/Bills/No.%205%20-%20Constitution%20(Amendment)%20Act.md) to make amendments to the Constitution?
+
+**Options:**
+
+- YES, I am in favour of the amendment
+- NO, I am not in favour of the amendment
+- ABSTAIN
 
 ---
 
