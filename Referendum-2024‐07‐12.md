@@ -10,6 +10,12 @@ The referendum on the constitutional amendment is declared to be successful. Pur
 | NO, I am not in favour of the amendment | 8 | 18% | 
 | ABSTAIN | 9 | 20% |
 
+| Turnout:          | 45  |
+| ---               | --- |
+| Valid votes cast: | 45 |
+| Spoiled ballots:  | 0   |
+| Rejected ballots: | 0  |
+
 ## Referendum 2024‐07‐12
 
 Pursuant to s. 207 of the *Constitution Act*, the following constitutional amendment is put to a referendum to seek the consent of the electors:
