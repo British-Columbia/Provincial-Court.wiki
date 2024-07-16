@@ -1,3 +1,14 @@
+## Referendum Results 2024‐07‐15
+
+The referendum on the constitutional amendment is declared to be successful. Pursuant to ss. 207-208 of the *Constitution Act*, the constitutional amendment becomes law after it receives royal assent from the Lieutenant Governor and is published on the King's Printer or in 72 hours, whichever comes first.
+
+### Results for Question 1:
+
+| | Votes | % |
+| --- | --- | --- |
+| YES, I am in favour of the amendment | 28 | 62% |
+| NO, I am not in favour of the amendment | 8 | 18% | 
+| ABSTAIN | 9 | 20% |
 
 ## Referendum 2024‐07‐12
 
