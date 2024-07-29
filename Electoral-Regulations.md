@@ -9,7 +9,7 @@
 - [Part 7 - Election Communications and Conduct](https://github.com/koala4lif/Vancouver-Municipal-Court/wiki/Electoral-Regulations#part-7---election-communications-and-conduct)
 - [Part 8 - Election Offences](https://github.com/koala4lif/Vancouver-Municipal-Court/wiki/Electoral-Regulations#part-8---election-offences)
 - [Part 9 - Additional Regulations](https://github.com/koala4lif/Vancouver-Municipal-Court/wiki/Electoral-Regulations#part-9---additional-regulations)
-- [Appendix 1 - Excerpts from the *Vancouver Charter*](https://github.com/koala4lif/Vancouver-Municipal-Court/wiki/Electoral-Regulations#appendix-1---excerpts-from-the-vancouver-charter)
+- [Part 10 - Political Parties](https://github.com/koala4lif/Vancouver-Municipal-Court/wiki/Electoral-Regulations#part-10---political-parties)
 
 
 ## Part 1 - Interpretation and Application
@@ -432,9 +432,98 @@
 
 78. Where there is a scheduling conflict, the schedule must be devised in a way that is preferential towards sections 178 and 179 of the *Constitution Act*.
 
+79. *Reserved*
+
+80. *Reserved*
+
+## Part 10 - Political Parties
+
+### Registration of parties
+
+81. With respect to the registration of political parties, “subscriber” means a person who joins the application for registration and becomes a member of the party if the application is approved. The subscribers must all agree to the form and content of the application.
+
+82. Applications must have at least five subscribers who qualify for candidacy under section 15. The applicant must also qualify for candidacy under section 15.
+
+83. Applications must have at least eight subscribers who are eligible voters.
+
+84. Prospective parties must have a public, maintained Discord server.
+
+85. Prospective parties must, as determined by the chief electoral officer: be made in good faith; be reasonably realistic or appropriate; have clear values; and be sufficiently distinct from other existing parties, including in branding.
+
+85 (1) A subscriber may submit an application to the chief electoral officer to register the prospective party, including
+- the intended name of the party,
+- the intended leader of the party,
+- the subscribers of the application and their Discord contact,
+- an invite link to the prospective party’s Discord server, and
+- a copy of any documents that these regulations require a registered party to have.
+
+85 (2) If the application satisfies all requirements, the chief electoral officer shall approve the registration. In doing so, the chief electoral officer shall update the official register of parties and write to the applicant to notify him.
+
+85 (3) If the chief electoral officer rejects the application, he shall write to the applicant to explain the cause for doing so.
+
+### Requirements of parties
+
+86. All registered parties must
+- have a public and maintained Discord server;
+- have at least five members who qualify for candidacy under section 15;
+- publish a list of current members on the 1st of every calendar month;
+- not utilize any official government, legislative, judicial or viceregal markings;
+- not imply the party has any official government, legislative, judicial or viceregal connection;
+- not imply that the party does or would undertake activity which is unlawful or otherwise corrupt;
+- not utilize any other party’s branding without permission;
+- maintain rules which govern the party’s internal affairs;
+- ensure they do not accept members who are not residents of British Columbia;
+- notify the chief electoral officer and members when a leader is selected or removed; and
+- notify the chief electoral officer and members when the rules are amended, including when the amended rules take effect.
+
+87. The name of a party may only be changed by approval of an application submitted to the chief electoral officer by the party leader.
+
+87 (1) Such an application shall, subject to (2), be approved unless the change of name would render the party insufficiently distinct from other existing parties or would cause the party to violate these regulations.
+
+87 (2) No application for the change of a party name may be approved when
+- a writ has been issued for a forthcoming election,
+- the chief electoral officer plausibly believes an election will be called within the next eighteen days, or
+- the Legislative Assembly is dissolved.
+
+88. An application to deregister a party may be submitted to the chief electoral officer by the party leader. Such an application shall be approved unless a writ has been issued for a forthcoming election, in which instance the chief electoral officer may exercise discretion.
+
+89. The rules of a party must
+- include the values of the party;
+- not conflict with law, including these regulations, and any conflicting elements do not apply;
+- describe the process for selection or removal of leader;
+- set out procedures for amending the rules; and
+- set out requirements and procedures for the admission, suspension and expulsion of members.
+
+90. For greater clarity, the rules of a party may
+- impose limitations on the powers of leader, including the power to make applications under this part;
+- require or not require the payment of fee to become a party member;
+- designate a party officer as having supremacy over the leader; and
+- allow for any one person or a group of people to control a party, including to select or remove the leader 
+- and amend the rules, but equally may also set these powers in a vote of members or a subset of members.
+
+91. For greater clarity, there is no requirement for nor restriction against parties being licensed as businesses.
+
+92. Only members of a party may stand for election under its name.
+
+### Enforcement relating to parties
+
+93. The chief electoral officer may require a political party to provide any information – except that which would be legally exempt from subpoena – that he views as necessary for him to have in the discharge of his duties.
+
+94. A party which is deregistered is considered to be abolished. There is no limitation against an application to register a party using the name, etc. of a deregistered party.
+
+95. The chief electoral officer may issue a notice of contravention to a party which does not conform to the requirements set in this part. If the violation is not remedied within five days, the chief electoral officer may deregister the party at his discretion.
+
+96. The chief electoral officer may order the removal of a party’s leader if he has committed an election offence under Part 8.
+
+97. The chief electoral officer may deregister any party which has not had a valid leader for more than four weeks.
+
+98. The chief electoral officer may deregister a party which has not, in his view, suitably contested a general election.
+
+99. The chief electoral officer may deregister a party which has fewer than five members.
+
 
 ---
 
-**REVISED FEBRUARY 4, 2024**
+**REVISED 28 JULY 2024**
 
 [Back to top](https://github.com/koala4lif/Vancouver-Municipal-Court/wiki/Electoral-Regulations#contents)
