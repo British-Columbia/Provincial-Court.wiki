@@ -24,6 +24,7 @@ Elections BC is responsible for administering elections under the *Constitution 
 
 ## Forms
 
-- [Petition for Recall (Fillable PDF)](https://trello.com/1/cards/65515eb819216e6a004c8ff1/attachments/6552c980bdf9d6094d52345a/download/Petition_for_Recall_Fillable.pdf)
-- [Challenge of Certification (Fillable PDF)](https://trello.com/1/cards/65515eb819216e6a004c8ff1/attachments/6557f33cc6b361de80061d80/download/Challenge_of_Certification_Fillable.pdf)
-- [Challenge of Candidate (Fillable PDF)](https://trello.com/1/cards/65515eb819216e6a004c8ff1/attachments/6557f3fdf94b71f3c50dfdeb/download/Challenge_of_Candidate_Fillable.pdf)
+- [Application for Party Registration Fillable.pdf (Fillable PDF)](https://trello.com/1/cards/65515eb819216e6a004c8ff1/attachments/66a710cc795b3e88f85c4f8e/download/Application_for_Party_Registration_Fillable.pdf)
+- [Petition for Recall (Fillable PDF)](https://trello.com/1/cards/65515eb819216e6a004c8ff1/attachments/66a710cb87e543dd2c9ad150/download/Petition_for_Recall_Fillable.pdf)
+- [Challenge of Certification (Fillable PDF)](https://trello.com/1/cards/65515eb819216e6a004c8ff1/attachments/66a710cad61a72569dedc14f/download/Challenge_of_Certification_Fillable.pdf)
+- [Challenge of Candidate (Fillable PDF)](https://trello.com/1/cards/65515eb819216e6a004c8ff1/attachments/66a710cadf54f830119d661d/download/Challenge_of_Candidate_Fillable.pdf)
