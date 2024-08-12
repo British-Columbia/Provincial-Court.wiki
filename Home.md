@@ -21,6 +21,7 @@ Elections BC is responsible for administering elections under the *Constitution 
 
 - [Electoral Regulations](https://github.com/koala4lif/Vancouver-Municipal-Court/wiki/Electoral-Regulations)
 - [Election Schedules](https://github.com/koala4lif/Vancouver-Municipal-Court/wiki/Election-Schedules)
+- [Registered Political Parties](https://github.com/British-Columbia/Provincial-Court/wiki/Registered-Political-Parties-%E2%80%90-Information)
 
 ## Forms
 
