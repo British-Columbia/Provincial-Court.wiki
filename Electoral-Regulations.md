@@ -448,7 +448,7 @@
 
 78 (4) All contributions are subject to the **contribution limit**, being $2000.00.
 
-78 (5) The contribution limit is the maximum amount an individual is permitted to contribute 
+78 (5) The contribution limit is the maximum amount an individual is permitted to contribute during any one election 
 
 - to each registered party and its candidates in total, and 
 - to each independent candidate.
