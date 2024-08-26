@@ -567,6 +567,6 @@
 
 ---
 
-**REVISED 28 JULY 2024**
+**REVISED 26 AUGUST 2024**
 
 [Back to top](https://github.com/koala4lif/Vancouver-Municipal-Court/wiki/Electoral-Regulations#contents)
