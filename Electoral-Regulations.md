@@ -20,7 +20,7 @@
 
 - "alternate account" means any Roblox account that is not the individual's primary account;
 - "by-election" means an election other than one conducted as part of a general election;
-- "campaign period" means the period between when the election is called and the close of final voting for the election;
+- "campaign period" means the period designated by the chief electoral officer for the purposes of campaigning which ends at the close of final voting for the election, unless otherwise ordered;
 - "candidate" means an individual whose nomination in relation to an election was approved by an electoral officer;
 - "chief electoral officer" means the Chief Judge under the *Constitution Act*;
 - "election" means an election of an individual to serve as Premier or member of Legislative Assembly;
@@ -264,17 +264,27 @@
 - before the nomination period, and
 - during the campaign period.
 
-43. A candidate must not campaign outside of the campaign hours established by the chief electoral officer.
+43. A candidate, a candidate's staff, and a political party must not campaign for or against a candidate or a political party outside of the campaign hours established by the chief electoral officer.
 
-43 (1) This section does not apply to supporters of the candidate or the candidate's campaign staff.
-
-### Advertisements
+### Political advertising on private property
 
 44. A landlord, person acting on a landlord's behalf, strata corporation, or person acting on behalf of a strata corporation must not prohibit a tenant or owner from displaying election advertising posters on the premises or units leased to the tenant or owner.
 
-44 (1) This includes the use of vBoards.
+44 (1) These regulations apply respecting the use of in-game billboards.
 
-45. A landlord, a strata corporation or a person acting on behalf of a landlord or strata corporation may set reasonable conditions relating to the size or type of election advertising posters that may be displayed on the premises.
+44 (2) A landlord, a strata corporation or a person acting on behalf of a landlord or strata corporation may set reasonable conditions relating to the size or type of election advertising posters that may be displayed on the premises.
+
+### Political advertising authorization
+
+45 (1)  Political advertising is any advertising that promotes or opposes a political party, its leader or a candidate.
+
+45 (2) Political advertising includes advertising about an issue that one or more registered political parties or candidates has taken a position on.
+
+45 (3) All political advertising must include a spoken or written line stating who authorized the advertising. 
+- All candidates must include their name in their political advertising (e.g. “Authorized by the XYZ campaign”).
+- Candidates affiliated with a political party must additionally include their affiliated party (e.g. “This advertisement was authorized by the XYZ political party").
+
+45 (4) Electoral regulations respecting campaigning also apply to the content of political advertising.
 
 ### Campaigning venues
 
@@ -428,11 +438,44 @@
 
 76 (2) A candidate may be required to demonstrate to an electoral officer that he or she is meaningfully participating in such advertising, campaign communications, debates, or demonstrations as to satisfy the requirements described in this section. 
 
-### Scheduling conflicts
+### Political financing 
 
-78. Where there is a scheduling conflict, the schedule must be devised in a way that is preferential towards sections 178 and 179 of the *Constitution Act*.
+78 (1) A candidate or political party must not receive any contributions made in contravention of these Regulations, and any candidate or political party who is offered a contribution which they know or ought to have known was made in contravention of these Regulations must report the contravention to an electoral officer immediately.
+
+78 (2) Only residents of British Columbia who are qualified voters can make contributions to a candidate or a political party, except if the candidate is an independent or the political party is not a registered party.
+
+78 (3) Companies, corporations, unions, and other groups or organizations cannot make contributions to a candidate or a political party, except if the candidate is an independent or the political party is not a registered party.
+
+78 (4) All contributions are subject to the **contribution limit**, being $2000.00.
+
+78 (5) The contribution limit is the maximum amount an individual is permitted to contribute 
+
+- to each registered party and its candidates in total, and 
+- to each independent candidate.
+
+<details>
+<summary>How does the contribution limit work?</summary>
+<br>    
+  
+**Permitted**
+  - $2000 to **registered party A**; $2000 to **registered party B**
+  - $2000 to **registered party A**; $2000 to **party B candidate**
+  - $2000 to **independent candidate A**; $2000 to **independent candidate B**
+  - $1500 to **registered party A**; $500 to **party A candidate**
+  
+**NOT permitted**
+  - $2000 to **registered party A**; $2000 to **party A candidate**
+  - $2000 to **party A candidate 1**; $2000 to **party A candidate 2**;
+  
+</details>
+
+78 (6) A candidate is permitted to contribute an additional amount equal to double the contribution limit to their own campaign or registered party, if applicable.
+
+### Reserved
 
 79. *Reserved*
+
+### Reserved
 
 80. *Reserved*
 
