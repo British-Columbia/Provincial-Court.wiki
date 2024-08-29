@@ -438,6 +438,13 @@
 
 76 (2) A candidate may be required to demonstrate to an electoral officer that he or she is meaningfully participating in such advertising, campaign communications, debates, or demonstrations as to satisfy the requirements described in this section. 
 
+### Reserved 
+
+77.  *Reserved*
+
+<details>
+<summary>Section 78 suspended effective 12:00 pm UTC 2024-08-30 until further notice</summary>
+
 ### Political financing 
 
 78 (1) A candidate or political party must not receive any contributions made in contravention of these Regulations, and any candidate or political party who is offered a contribution which they know or ought to have known was made in contravention of these Regulations must report the contravention to an electoral officer immediately.
@@ -470,6 +477,8 @@
 </details>
 
 78 (6) A candidate is permitted to contribute an additional amount equal to double the contribution limit to their own campaign or registered party, if applicable.
+
+</details>
 
 ### Reserved
 
@@ -567,6 +576,6 @@
 
 ---
 
-**REVISED 26 AUGUST 2024**
+**REVISED 30 AUGUST 2024**
 
 [Back to top](https://github.com/koala4lif/Vancouver-Municipal-Court/wiki/Electoral-Regulations#contents)
