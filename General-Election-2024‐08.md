@@ -2,7 +2,7 @@
 
 This writ of election is issued in accordance with OIC 22/2024.
 
-### Election of members of Legislative Assembly
+### Election of Members of Legislative Assembly
 
 | Means of Election              | Number to be Elected |
 | ---                            | ---                  |
