@@ -16,6 +16,6 @@ This writ of election is issued in accordance with OIC 22/2024.
 | Certification of results | 2024-09-15          |                     |
 
 - ### [Nomination Form](https://forms.office.com/r/djNQDp8urM)
-  - **Individual nomination form:** Must be submitted *personally* by the individual seeking nomination. It is an offence to purport to nominate an individual for an election without authority to do so.
+  - **Individual nomination form:** Must be submitted *personally* by the individual seeking nomination. It is an offence to purport to nominate an individual for an election without authority to do so. All individuals seeking nomination must submit this form, without exception.
   - **Party leaders' portal:** Party leaders will receive further instructions.
 - ### [Electoral Regulations](https://github.com/koala4lif/Vancouver-Municipal-Court/wiki/Electoral-Regulations)
