@@ -261,7 +261,8 @@
 ### When campaigning activities permitted
 
 42. Unless otherwise ordered in a writ of election, campaigning is permitted only
-- before the nomination period, and
+- before the nomination period, 
+- during the nomination period, and
 - during the campaign period.
 
 43. A candidate, a candidate's staff, and a political party must not campaign for or against a candidate or a political party outside of the campaign hours established by the chief electoral officer.
