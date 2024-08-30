@@ -2,9 +2,12 @@
 
 This writ of election is issued in accordance with OIC 22/2024.
 
-| Office                         | Number to be Elected |
+### Election of members of Legislative Assembly
+
+| Means of Election              | Number to be Elected |
 | ---                            | ---                  |
-| Member of Legislative Assembly | 10                   |
+| Plurality at-large             | 4                    |
+| Party list                     | 6                    |
 
 ### Schedule (UTC)
 
