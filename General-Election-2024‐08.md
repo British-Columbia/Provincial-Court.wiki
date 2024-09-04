@@ -1,5 +1,7 @@
 ## Nomination Results 2024-09-04
 
+### Individual nominations
+
 | Individual Nominated | Status | Party Affiliation | Notes |
 | ---                 | ---      | --- | --- | 
 | JJ0BY | Approved | Independent |     |
@@ -23,6 +25,8 @@
 | CaesahrSalad | Approved | Independent  |     |
 | b_aconxv | Approved | Independent  |     |
 | T_xom | Approved | Independent  |     |
+
+### Party list nominations
 
 | Party Nominated | Status | Party List (in order) | Notes |
 | ---                 | ---      | --- | --- | 
