@@ -1,4 +1,4 @@
-## Nomination Results 2024-06-05
+## Nomination Results 2024-09-04
 
 | Individual Nominated | Status | Party Affiliation | Notes |
 | ---                 | ---      | --- | --- | 
