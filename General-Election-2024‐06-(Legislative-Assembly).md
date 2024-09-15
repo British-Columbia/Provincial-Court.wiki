@@ -38,8 +38,8 @@ The Chief Electoral Officer certifies and returns the voting results of the Gene
 
 ### Beginning and End of Terms
 
-- The first Legislative Assembly is authorized to conduct business on 2024-06-09.
-- The first Legislative Assembly will dissolve on 2024-10-02.
+- The second Legislative Assembly is authorized to conduct business on 2024-06-09.
+- The second Legislative Assembly will dissolve on 2024-10-02.
 
 ### Challenge of Certification
 
