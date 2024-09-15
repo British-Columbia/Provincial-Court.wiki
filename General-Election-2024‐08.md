@@ -109,8 +109,8 @@ This writ of election is issued in accordance with OIC 22/2024.
 
 | Means of Election              | Number to be Elected |
 | ---                            | ---                  |
-| Plurality at-large             | 4                    |
-| Party list                     | 6                    |
+| Individual ballot (plurality at-large) | 4                    |
+| Party list ballot              | 6                    |
 
 ### Schedule (UTC)
 
