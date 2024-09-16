@@ -61,7 +61,7 @@ The Chief Electoral Officer certifies and returns the voting results of the Gene
 | Debatinglyness | Azoy Party of British Columbia | Esquimalt |
 | hxamz_a | BC Labour | Fernwood |
 | ManslyYT | ReformBC | Hillside |
-| NotTowoasty | Azoy Party of British Columbia | Beacon Hill |
+| NotTowoasty | Azoy Party of British Columbia | Burnside |
 | tthelakes | ReformBC | James Bay |
 
 ## Nomination Results 2024-09-04
