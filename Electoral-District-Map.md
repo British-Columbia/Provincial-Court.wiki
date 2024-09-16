@@ -1,3 +1,12 @@
-![Electoral District Map]()
+### Electoral districts
 
-TEMPORARILY UNAVAILABLE
+- Burnside 
+- Esquimalt 
+- Fernwood 
+- Hillside 
+- James Bay 
+- North Park 
+- Oak Bay 
+- Rockland 
+- Saanich 
+- Victoria West 
